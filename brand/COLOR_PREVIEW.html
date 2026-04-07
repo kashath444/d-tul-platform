@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D-TUL Color Palette Preview</title>
+    <style>
+        :root {
+            --amber-primary: #F59E0B;
+            --amber-warm: #FBBF24;
+            --amber-deep: #D97706;
+            --amber-ember: #92400E;
+            
+            --surface-deep: #0B1120;
+            --surface-base: #0F172A;
+            --surface-raised: #1E293B;
+            --surface-highlight: #334155;
+            
+            --text-primary: #F8FAFC;
+            --text-secondary: #CBD5E1;
+            --text-muted: #64748B;
+            --text-dim: #334155;
+            
+            --status-danger: #EF4444;
+            --status-warning: #F59E0B;
+            --status-safe: #10B981;
+            --status-info: #3B82F6;
+        }
+        
+        body {
+            background-color: var(--surface-deep);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 40px;
+        }
+        
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 40px;
+            color: var(--amber-primary);
+        }
+        
+        .section {
+            margin-bottom: 60px;
+        }
+        
+        .section-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--text-dim);
+            padding-bottom: 10px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .swatch {
+            height: 120px;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-end;
+            padding: 15px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .swatch span {
+            background: rgba(0,0,0,0.5);
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+
+        .dark-text span {
+            background: rgba(255,255,255,0.5);
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <h1>D-TUL Brand Palette</h1>
+    
+    <div class="section">
+        <div class="section-title">Amber System (Accents)</div>
+        <div class="grid">
+            <div class="swatch" style="background-color: var(--amber-primary);"><span>Primary #F59E0B</span></div>
+            <div class="swatch" style="background-color: var(--amber-warm);"><span>Warm #FBBF24</span></div>
+            <div class="swatch" style="background-color: var(--amber-deep);"><span>Deep #D97706</span></div>
+            <div class="swatch" style="background-color: var(--amber-ember);"><span>Ember #92400E</span></div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">Surface Palette (Backgrounds)</div>
+        <div class="grid">
+            <div class="swatch" style="background-color: var(--surface-deep);"><span>Deep #0B1120</span></div>
+            <div class="swatch" style="background-color: var(--surface-base);"><span>Base #0F172A</span></div>
+            <div class="swatch" style="background-color: var(--surface-raised);"><span>Raised #1E293B</span></div>
+            <div class="swatch" style="background-color: var(--surface-highlight);"><span>Highlight #334155</span></div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">Text Hierarchy</div>
+        <div class="grid">
+            <div class="swatch" style="background-color: var(--text-primary); color: black;"><span style="background: rgba(255,255,255,0.8);">Primary #F8FAFC</span></div>
+            <div class="swatch" style="background-color: var(--text-secondary); color: black;"><span style="background: rgba(255,255,255,0.8);">Secondary #CBD5E1</span></div>
+            <div class="swatch" style="background-color: var(--text-muted);"><span>Muted #64748B</span></div>
+            <div class="swatch" style="background-color: var(--text-dim);"><span>Dim #334155</span></div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <div class="section-title">Status Indicators</div>
+        <div class="grid">
+            <div class="swatch" style="background-color: var(--status-danger);"><span>Danger #EF4444</span></div>
+            <div class="swatch" style="background-color: var(--status-warning);"><span>Warning #F59E0B</span></div>
+            <div class="swatch" style="background-color: var(--status-safe);"><span>Safe #10B981</span></div>
+            <div class="swatch" style="background-color: var(--status-info);"><span>Info #3B82F6</span></div>
+        </div>
+    </div>
+</body>
+</html>

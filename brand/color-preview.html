@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D-TUL Color System Preview</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700&display=swap');
+        
+        :root {
+            /* AMBER SYSTEM */
+            --amber-primary: #F59E0B;
+            --amber-warm: #FBBF24;
+            --amber-deep: #D97706;
+            --amber-ember: #92400E;
+            
+            /* SURFACE PALETTE */
+            --surface-deep: #0B1120;
+            --surface-base: #0F172A;
+            --surface-raised: #1E293B;
+            --surface-highlight: #334155;
+            
+            /* TEXT HIERARCHY */
+            --text-primary: #F8FAFC;
+            --text-secondary: #CBD5E1;
+            --text-muted: #64748B;
+            --text-dim: #334155;
+            
+            /* STATUS */
+            --status-danger: #EF4444;
+            --status-warning: #F59E0B;
+            --status-safe: #10B981;
+            --status-info: #3B82F6;
+            
+            /* BORDERS */
+            --border-subtle: rgba(248, 250, 252, 0.06);
+            --border-default: rgba(248, 250, 252, 0.10);
+            --border-hover: rgba(248, 250, 252, 0.20);
+            --border-accent: rgba(245, 158, 11, 0.30);
+            
+            /* GLOW */
+            --amber-glow-10: rgba(245, 158, 11, 0.10);
+            --amber-glow-20: rgba(245, 158, 11, 0.20);
+
+            font-family: 'Inter', sans-serif;
+            background-color: var(--surface-deep);
+            color: var(--text-primary);
+        }
+        
+        body { padding: 40px; }
+        
+        h1, h2, h3 { font-family: 'Outfit', sans-serif; font-weight: 700; letter-spacing: -0.02em; }
+        .mono { font-family: 'JetBrains Mono', monospace; font-size: 14px; }
+        
+        .section {
+            background-color: var(--surface-base);
+            padding: 40px;
+            border-radius: 16px;
+            margin-bottom: 40px;
+            border: 1px solid var(--border-default);
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .card {
+            background-color: var(--surface-raised);
+            border: 1px solid var(--border-default);
+            border-radius: 12px;
+            padding: 24px;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+        
+        .card:hover {
+            background-color: var(--surface-highlight);
+            border-color: var(--border-accent);
+            box-shadow: 0 0 20px var(--amber-glow-10);
+        }
+
+        .badge {
+            background-color: rgba(245, 158, 11, 0.12);
+            color: var(--amber-primary);
+            border: 1px solid rgba(245, 158, 11, 0.20);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        .btn-primary {
+            background-color: var(--amber-primary);
+            color: #FFFFFF;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--amber-deep);
+            box-shadow: 0 0 20px var(--amber-glow-20);
+        }
+
+        .btn-ghost {
+            background-color: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-default);
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        
+        .btn-ghost:hover {
+            border-color: var(--border-hover);
+            background-color: var(--surface-highlight);
+        }
+
+        .status-danger { border-left: 4px solid var(--status-danger); background-color: rgba(239, 68, 68, 0.05); }
+        .status-warning { border-left: 4px solid var(--status-warning); background-color: rgba(245, 158, 11, 0.05); }
+        .status-safe { border-left: 4px solid var(--status-safe); background-color: rgba(16, 185, 129, 0.05); }
+
+        .palette-grid {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+        .swatch {
+            width: 80px;
+            height: 80px;
+            border-radius: 8px;
+            border: 1px solid var(--border-default);
+            display: flex;
+            align-items: flex-end;
+            padding: 8px;
+            font-size: 11px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div style="text-align: center; margin-bottom: 60px;">
+        <h1 style="font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: -0.03em; margin-bottom: 8px;">Certainty at scale.</h1>
+        <p style="color: var(--text-secondary); font-size: 18px;">Compliance intelligence & regulatory assessment</p>
+        <div style="margin-top: 32px; display: flex; gap: 16px; justify-content: center;">
+            <button class="btn-primary">Run Assessment</button>
+            <button class="btn-ghost">Methodology</button>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Brand Identity Palette</h2>
+        <div class="palette-grid">
+            <div class="swatch" style="background-color: var(--amber-primary); color: #000;">#F59E0B</div>
+            <div class="swatch" style="background-color: var(--amber-warm); color: #000;">#FBBF24</div>
+            <div class="swatch" style="background-color: var(--amber-deep); color: #fff;">#D97706</div>
+            <div class="swatch" style="background-color: var(--amber-ember); color: #fff;">#92400E</div>
+        </div>
+        
+        <h2>Surface Palette</h2>
+        <div class="palette-grid">
+            <div class="swatch" style="background-color: var(--surface-deep); color: #fff;">#0B1120</div>
+            <div class="swatch" style="background-color: var(--surface-base); color: #fff;">#0F172A</div>
+            <div class="swatch" style="background-color: var(--surface-raised); color: #fff;">#1E293B</div>
+            <div class="swatch" style="background-color: var(--surface-highlight); color: #fff;">#334155</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Component Preview</h2>
+        <div class="card-grid">
+            <div class="card">
+                <span class="badge">16 CFR Part 425</span>
+                <h3>Cancel-Score</h3>
+                <p style="color: var(--text-secondary); font-size: 15px; margin-bottom: 24px;">FTC negative option rule compliance instrument.</p>
+                <div class="mono" style="color: var(--text-muted);">Status: Ready</div>
+            </div>
+            
+            <div class="card status-danger">
+                <h3 style="margin-top: 0;">High Exposure</h3>
+                <p style="color: var(--text-secondary); font-size: 15px;">Your checkout flow violates FTC §425.4(a)(1) by lacking a simple cancellation mechanism.</p>
+                <div class="mono" style="margin-top: 16px; color: var(--status-danger);">Penalty: $51,744/violation</div>
+            </div>
+            
+            <div class="card status-warning">
+                <h3 style="margin-top: 0;">Medium Risk</h3>
+                <p style="color: var(--text-secondary); font-size: 15px;">Terms of service not clearly presented before billing information collection.</p>
+            </div>
+
+            <div class="card status-safe">
+                <h3 style="margin-top: 0;">Compliant</h3>
+                <p style="color: var(--text-secondary); font-size: 15px;">Your confirmation step meets all regulatory mandates under the revised directives.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

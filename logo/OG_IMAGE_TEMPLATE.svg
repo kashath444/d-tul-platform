@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0B1120" />
+  
+  <!-- Subtle Gradient Mesh Effect (Placeholder) -->
+  <defs>
+    <radialGradient id="mesh" cx="80%" cy="20%" r="60%" fx="80%" fy="20%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#mesh)" />
+
+  <!-- Monogram -->
+  <g transform="translate(100, 100) scale(0.4)">
+    <!-- Vertical Bar -->
+    <rect x="116" y="56" width="80" height="400" fill="#F59E0B" />
+    <!-- Outer arc -->
+    <path d="M 196 56 A 200 200 0 0 1 196 456 L 196 416 A 160 160 0 0 0 196 96 Z" fill="#D97706" />
+    <!-- Middle arc -->
+    <path d="M 196 96 A 160 160 0 0 1 196 416 L 196 376 A 120 120 0 0 0 196 136 Z" fill="#FBBF24" />
+    <!-- Inner arc -->
+    <path d="M 196 136 A 120 120 0 0 1 196 376 L 196 336 A 80 80 0 0 0 196 176 Z" fill="#F59E0B" />
+  </g>
+
+  <!-- Brand Name -->
+  <text x="320" y="240" font-family="Outfit, sans-serif" font-weight="700" font-size="80" fill="#F8FAFC" letter-spacing="-0.04em">D-TUL</text>
+  
+  <!-- Headline Placeholder -->
+  <text x="100" y="420" font-family="Outfit, sans-serif" font-weight="600" font-size="72" fill="#F8FAFC" letter-spacing="-0.02em">[POWER STATEMENT]</text>
+  
+  <!-- Subheadline Placeholder -->
+  <text x="100" y="500" font-family="Inter, sans-serif" font-weight="400" font-size="28" fill="#CBD5E1">Instruments and Kits for regulatory assessment.</text>
+  
+  <!-- Trust Bar -->
+  <rect x="0" y="580" width="1200" height="50" fill="#0F172A" />
+  <text x="600" y="612" font-family="JetBrains Mono, monospace" font-weight="500" font-size="18" fill="#64748B" text-anchor="middle" letter-spacing="0.05em">5 INSTRUMENTS • 4 JURISDICTIONS • CLIENT-SIDE ONLY</text>
+</svg>

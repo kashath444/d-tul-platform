@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="100%" r="70%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="1200" height="630" fill="#0B1120" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <rect width="1200" height="8" fill="#F59E0B" />
+
+  <text x="80" y="280" font-family="'Outfit', system-ui, sans-serif" font-weight="700" font-size="80" fill="#F8FAFC" letter-spacing="-3">
+    Certainty at scale.
+  </text>
+  
+  <text x="80" y="380" font-family="'Inter', system-ui, sans-serif" font-weight="400" font-size="36" fill="#CBD5E1">
+    Compliance intelligence &amp; regulatory assessment
+  </text>
+
+  <g transform="translate(80, 80) scale(0.12)">
+     <rect x="116" y="56" width="80" height="400" fill="#F59E0B" />
+     <path d="M 196 56 A 200 200 0 0 1 196 456 L 196 416 A 160 160 0 0 0 196 96 Z" fill="#D97706" />
+     <path d="M 196 96 A 160 160 0 0 1 196 416 L 196 376 A 120 120 0 0 0 196 136 Z" fill="#FBBF24" />
+     <path d="M 196 136 A 120 120 0 0 1 196 376 L 196 336 A 80 80 0 0 0 196 176 Z" fill="#F59E0B" />
+  </g>
+  <text x="160" y="130" font-family="'Outfit', system-ui, sans-serif" font-weight="700" font-size="48" fill="#F8FAFC" letter-spacing="-2">
+    D-TUL
+  </text>
+</svg>
