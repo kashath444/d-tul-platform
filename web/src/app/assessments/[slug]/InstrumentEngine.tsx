@@ -4,9 +4,8 @@ import React, { useState, useEffect } from "react";
 import { Tool } from "@/data/types";
 import { LiquidButton } from "@/components/LiquidButton";
 import { analytics } from "@/lib/analytics/tracker";
-import { ShieldCheck, ShieldAlert, ArrowRight, RefreshCcw, Lock } from "lucide-react";
+import { ShieldCheck, ShieldAlert, ArrowRight, RefreshCcw, FileText, ExternalLink } from "lucide-react";
 import { repository, ScanResultRow } from "@/lib/db/repository";
-import { useSession, signIn } from "next-auth/react";
 
 type Question = {
   id: string;
@@ -238,15 +237,14 @@ const INSTRUMENT_LOGIC: Record<string, Question[]> = {
 };
 
 export function InstrumentEngine({ tool }: { tool: Tool }) {
-  const { data: session, status: authStatus } = useSession();
   const logic = INSTRUMENT_LOGIC[tool.slug] || [];
   const [currentStep, setCurrentStep] = useState(0);
   const [answers, setAnswers] = useState<Record<string, number>>({});
   const [completed, setCompleted] = useState(false);
   const [totalExposure, setTotalExposure] = useState<number | null>(null);
-  const [showAuthWall, setShowAuthWall] = useState(false);
   const [startTime, setStartTime] = useState<number>(Date.now());
   const [errorState, setErrorState] = useState<Error | null>(null);
+  const [citationDetails, setCitationDetails] = useState<string[]>([]);
 
   if (errorState) throw errorState;
 
@@ -269,28 +267,27 @@ export function InstrumentEngine({ tool }: { tool: Tool }) {
   };
 
   const handleNext = async () => {
-    // The "Hook & Lock" Protocol:
-    // Allow completion of Step 1 anonymously, but block transition to Step 2.
-    const isAuthenticated = authStatus === "authenticated";
-    
-    if (currentStep === 0 && !isAuthenticated && !showAuthWall) {
-      setShowAuthWall(true);
-      analytics.track("engagement", { type: "auth_wall_triggered", step: currentStep });
-      return;
-    }
-
     if (currentStep < logic.length - 1) {
       setCurrentStep(prev => prev + 1);
       setStartTime(Date.now());
     } else {
       try {
+        // Collect citation details for flagged items
+        const flaggedCitations: string[] = [];
         const gateResponses: Record<string, boolean> = {};
+        
         Object.entries(answers).forEach(([qId, index]) => {
           const q = logic.find(x => x.id === qId);
           if (q) {
-            gateResponses[qId] = q.options[index].risk === "low";
+            const isCompliant = q.options[index].risk === "low";
+            gateResponses[qId] = isCompliant;
+            if (!isCompliant && q.options[index].citationInfo) {
+              flaggedCitations.push(q.options[index].citationInfo);
+            }
           }
         });
+
+        setCitationDetails(flaggedCitations);
 
         const scanData: Omit<ScanResultRow, "id" | "timestamp"> = {
           url: window.location.pathname,
@@ -309,13 +306,10 @@ export function InstrumentEngine({ tool }: { tool: Tool }) {
           body: JSON.stringify({
             ...scanData,
             instrumentSlug: tool.slug,
-            uid: session?.user?.email
           })
         });
 
-
-
-        if (!response.ok) throw new Error("Compliance scan failed.");
+        if (!response.ok) throw new Error("Assessment submission failed.");
         const data = await response.json();
         
         setTotalExposure(data.totalExposure);
@@ -324,110 +318,93 @@ export function InstrumentEngine({ tool }: { tool: Tool }) {
         analytics.track("instrument", { 
           action: "complete", 
           tool: tool.slug, 
-          status: data.totalExposure > 0 ? "Danger" : "Safe",
+          status: data.totalExposure > 0 ? "exposure_detected" : "compliant",
           exposure: data.totalExposure
         });
       } catch (err: unknown) {
-        console.error("Scan failure:", err);
+        console.error("Assessment error:", err);
         setErrorState(err instanceof Error ? err : new Error(String(err)));
       }
     }
   };
 
 
-  if (logic.length === 0) return <div className="text-center text-text-muted">Instrument protocol review in progress.</div>;
+  if (logic.length === 0) return <div className="text-center text-text-muted">Assessment module under review.</div>;
 
-  if (showAuthWall) {
-    return (
-      <div className="animate-in fade-in slide-in-from-bottom-8 duration-1000 ease-out">
-        <div className="glass-panel mb-8 p-10 border-brand-crimson/30 relative overflow-hidden group">
-          {/* Subtle Background Glow */}
-          <div className="absolute -top-24 -right-24 w-48 h-48 bg-brand-crimson/10 blur-[80px] rounded-full group-hover:bg-brand-crimson/20 transition-colors duration-700" />
-          
-          <div className="relative z-10">
-            <div className="flex items-center gap-4 mb-6">
-              <div className="p-3 bg-brand-crimson/10 border border-brand-crimson/20 rounded-sm">
-                <Lock className="w-6 h-6 text-brand-crimson animate-pulse" />
-              </div>
-              <div>
-                <h3 className="text-white font-display uppercase tracking-[0.3em] text-xl font-semibold">Clinical Identity Lock</h3>
-                <div className="h-px w-12 bg-brand-crimson mt-1" />
-              </div>
-            </div>
-            
-            <div className="space-y-4 text-text-secondary">
-              <p className="text-sm leading-relaxed font-light">
-                Standard statutory exposure mapping requires a <span className="text-white font-medium">verified principal identity</span>. 
-              </p>
-              <div className="p-4 bg-surface-base/50 border-l-2 border-brand-crimson font-mono text-[11px] text-text-muted leading-tight uppercase">
-                PROTOCOL: AUTH_IDENTITY_GATE_V5<br/>
-                STATUS: GATED_PENDING_VERIFICATION<br/>
-                SESSION_TYPE: TRANSIENT_HOOK
-              </div>
-              <p className="text-[10px] uppercase tracking-widest text-text-dim italic">
-                * Your progress on Step 1 has been cached in the temporary session buffer.
-              </p>
-            </div>
-          </div>
-        </div>
-        
-        <div className="space-y-6">
-          <LiquidButton 
-            variant="primary" 
-            className="w-full py-8 uppercase tracking-[0.4em] font-display text-xs shadow-[0_0_40px_rgba(153,27,27,0.15)] hover:shadow-[0_0_60px_rgba(153,27,27,0.25)] transition-all"
-            onClick={() => signIn("github", { callbackUrl: window.location.href })}
-          >
-            Authenticate to Proceed
-          </LiquidButton>
-          
-          <div className="flex items-center justify-center gap-8 opacity-40">
-            <div className="flex items-center gap-2">
-              <div className="w-1 h-1 bg-status-safe rounded-full animate-ping" />
-              <span className="text-[9px] font-mono uppercase tracking-tighter text-text-muted">AES-256 Encrypted</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <div className="w-1 h-1 bg-status-info rounded-full" />
-              <span className="text-[9px] font-mono uppercase tracking-tighter text-text-muted">Statutory Compliant</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    );
-  }
-
-
+  // --- Results Screen ---
   if (completed) {
-    const isSafe = totalExposure === 0;
+    const isCompliant = totalExposure === 0;
+    const totalQuestions = logic.length;
+    const compliantCount = Object.entries(answers).filter(([qId, index]) => {
+      const q = logic.find(x => x.id === qId);
+      return q && q.options[index].risk === "low";
+    }).length;
+
     return (
       <div className="space-y-8 animate-in fade-in zoom-in-95 duration-500">
+        {/* Result Header */}
         <div className="flex flex-col items-center text-center p-8 border-b border-border-subtle">
-          {isSafe ? <ShieldCheck className="w-16 h-16 text-status-safe mb-6" /> : <ShieldAlert className="w-16 h-16 text-status-danger mb-6" />}
-          <h2 className="text-3xl font-display font-semibold text-white uppercase tracking-widest">{isSafe ? "Nominal Alignment" : "Exposure Detected"}</h2>
-          {!isSafe && (
+          {isCompliant ? <ShieldCheck className="w-16 h-16 text-status-safe mb-6" /> : <ShieldAlert className="w-16 h-16 text-status-danger mb-6" />}
+          <h2 className="text-3xl font-display font-semibold text-white uppercase tracking-widest">
+            {isCompliant ? "Assessment Complete" : "Exposure Identified"}
+          </h2>
+          <p className="text-text-secondary mt-4 max-w-lg">
+            {isCompliant 
+              ? `Your responses indicate alignment with ${tool.badge} requirements across all ${totalQuestions} assessment criteria.`
+              : `Your responses indicate potential non-compliance with ${tool.badge} in ${totalQuestions - compliantCount} of ${totalQuestions} areas assessed.`
+            }
+          </p>
+          {!isCompliant && (
             <div className="mt-6 p-6 bg-status-danger/10 border border-status-danger/20">
-              <span className="text-[10px] font-mono text-status-danger uppercase tracking-[0.2em] block mb-2">Max Statutory Exposure</span>
+              <span className="text-[10px] font-mono text-status-danger uppercase tracking-[0.2em] block mb-2">Maximum Statutory Penalty</span>
               <span className="text-5xl font-mono text-white">${totalExposure?.toLocaleString()}</span>
+              <p className="text-xs text-text-muted mt-2">Based on published enforcement guidelines for {tool.badge}.</p>
             </div>
           )}
         </div>
-        <p className="text-xs text-text-dim text-center uppercase tracking-widest leading-relaxed">
-          {isSafe ? `Your responses indicate no immediate exposure under ${tool.badge}.` : `Structural deviations from ${tool.badge} identified. Figures based on current civil penalty guidelines.`}
-        </p>
-        <div className="flex justify-center pt-8 border-t border-border-subtle">
-          <button onClick={() => { setCompleted(false); setCurrentStep(0); setAnswers({}); }} className="flex items-center gap-2 text-xs text-text-muted hover:text-white uppercase tracking-widest transition-colors">
-            <RefreshCcw className="w-3 h-3" /> Re-Run Protocol
+
+        {/* Flagged Citations */}
+        {citationDetails.length > 0 && (
+          <div className="space-y-3">
+            <h3 className="text-xs font-mono text-text-muted uppercase tracking-widest flex items-center gap-2">
+              <FileText className="w-4 h-4 text-brand-crimson" />
+              Regulatory Citations Referenced
+            </h3>
+            {citationDetails.map((cite, i) => (
+              <div key={i} className="p-4 bg-surface-base border-l-2 border-status-warning text-sm text-text-secondary">
+                {cite}
+              </div>
+            ))}
+          </div>
+        )}
+
+        {/* Disclaimer */}
+        <div className="p-4 bg-surface-base border border-border-subtle text-xs text-text-muted">
+          <p><strong className="text-text-secondary">Important:</strong> This assessment is based on your self-reported responses and does not constitute legal advice. Penalty figures reflect published statutory maximums. Consult qualified legal counsel before making compliance decisions.</p>
+        </div>
+
+        {/* Actions */}
+        <div className="flex flex-col sm:flex-row justify-center gap-4 pt-8 border-t border-border-subtle">
+          <button onClick={() => { setCompleted(false); setCurrentStep(0); setAnswers({}); setCitationDetails([]); }} className="flex items-center justify-center gap-2 text-xs text-text-muted hover:text-white uppercase tracking-widest transition-colors px-6 py-3 border border-border-default hover:border-white/20">
+            <RefreshCcw className="w-3 h-3" /> Retake Assessment
           </button>
+          {tool.citations[0]?.url && (
+            <a href={tool.citations[0].url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 text-xs text-brand-crimson hover:text-white uppercase tracking-widest transition-colors px-6 py-3 border border-brand-crimson/20 hover:border-brand-crimson/50">
+              <ExternalLink className="w-3 h-3" /> View Source Regulation
+            </a>
+          )}
         </div>
       </div>
     );
   }
 
+  // --- Question Flow ---
   const q = logic[currentStep];
 
   return (
     <div className="animate-in fade-in duration-500">
       <div className="flex items-center justify-between mb-10">
-        <span className="text-[10px] font-mono text-text-muted uppercase tracking-[0.2em]">Step {currentStep + 1} / {logic.length}</span>
+        <span className="text-[10px] font-mono text-text-muted uppercase tracking-[0.2em]">Question {currentStep + 1} of {logic.length}</span>
         <div className="flex gap-1">
           {logic.map((_, i) => <div key={i} className={`h-1 w-6 ${i <= currentStep ? 'bg-brand-crimson' : 'bg-surface-base'}`} />)}
         </div>
@@ -435,7 +412,7 @@ export function InstrumentEngine({ tool }: { tool: Tool }) {
       <h2 className="text-2xl text-white font-display font-medium mb-10 leading-tight">{q.text}</h2>
       <div className="space-y-4 mb-12">
         {q.options.map((opt, i) => (
-          <button key={i} onClick={() => handleSelect(i)} className={`w-full text-left p-5 border transition-all duration-300 ${answers[q.id] === i ? "bg-brand-crimson/10 border-brand-crimson text-white shadow-[0_0_20px_rgba(245,158,11,0.1)]" : "bg-surface-base border-border-default text-text-secondary hover:border-brand-crimson/40"}`}>
+          <button key={i} onClick={() => handleSelect(i)} className={`w-full text-left p-5 border transition-all duration-300 cursor-pointer ${answers[q.id] === i ? "bg-brand-crimson/10 border-brand-crimson text-white" : "bg-surface-base border-border-default text-text-secondary hover:border-brand-crimson/40"}`}>
             <div className="flex items-center justify-between">
               <span className="text-sm font-light">{opt.label}</span>
               {answers[q.id] === i && <div className="w-2 h-2 bg-brand-crimson rounded-full" />}
@@ -447,7 +424,7 @@ export function InstrumentEngine({ tool }: { tool: Tool }) {
         <span className="text-[10px] font-mono text-text-dim uppercase tracking-[0.2em]">Citing: {tool.badge}</span>
         <LiquidButton variant="primary" onClick={handleNext} disabled={answers[q.id] === undefined} className="disabled:opacity-30">
           <span className="flex items-center gap-3">
-            {currentStep === logic.length - 1 ? "Generate Report" : "Continue"}
+            {currentStep === logic.length - 1 ? "Complete Assessment" : "Continue"}
             <ArrowRight className="w-4 h-4" />
           </span>
         </LiquidButton>

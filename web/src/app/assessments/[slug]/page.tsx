@@ -77,10 +77,7 @@ export default async function InstrumentPage({ params }: { params: Promise<{ slu
             <div className="flex items-center gap-2 text-status-warning bg-status-warning/10 px-3 py-1 border border-status-warning/20">
               <ShieldAlert className="w-4 h-4" /> PENALTY CAP: {tool.riskStat}
             </div>
-            <div className="flex items-center gap-2 text-text-muted px-3 py-1 border border-border-default bg-surface-raised">
-              🔒 RUNNING LOCALLY IN BROWSER
-            </div>
-            <Link href="/protocol" className="flex items-center gap-2 text-text-muted hover:text-white px-3 py-1 transition-colors">
+            <Link href="/trust" className="flex items-center gap-2 text-text-muted hover:text-white px-3 py-1 transition-colors">
               <BookOpen className="w-4 h-4" /> VIEW METHODOLOGY
             </Link>
           </div>

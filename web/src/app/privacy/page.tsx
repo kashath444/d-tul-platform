@@ -4,16 +4,16 @@ import Link from "next/link";
 import { useEffect, useState, useRef } from "react";
 
 const SECTIONS = [
-  { id: "preamble", label: "01. Philosophical Purity" },
-  { id: "sovereignty", label: "02. Architectural Sovereignty" },
-  { id: "deterministic", label: "03. Deterministic Privacy" },
-  { id: "isolation", label: "04. PII Isolation Protocol" },
-  { id: "registry", label: "05. Statutory Registry" },
-  { id: "immunity", label: "06. Third-Party Immunity" },
-  { id: "shield", label: "07. The Discovery Shield" },
-  { id: "audit", label: "08. Clinical Audit Protocol" },
-  { id: "retention", label: "09. Zero-Persistence" },
-  { id: "accountability", label: "10. Institutional Duty" },
+  { id: "preamble", label: "01. Enterprise Data Stewardship" },
+  { id: "sovereignty", label: "02. Data Minimization Protocol" },
+  { id: "deterministic", label: "03. Privacy by Default" },
+  { id: "isolation", label: "04. Identity Segregation" },
+  { id: "registry", label: "05. Compliance Mapping" },
+  { id: "immunity", label: "06. External Integrations" },
+  { id: "shield", label: "07. Subpoena Defense" },
+  { id: "audit", label: "08. Audit Protocol" },
+  { id: "retention", label: "09. Retention Constraints" },
+  { id: "accountability", label: "10. Operational Transparency" },
 ];
 
 export default function PrivacyPage() {
@@ -150,52 +150,49 @@ export default function PrivacyPage() {
         <div className="flex-1 max-w-3xl">
           <header className="mb-24 lg:mb-40">
             <h1 className="text-5xl lg:text-7xl font-display font-light text-white tracking-tighter leading-tight mb-12">
-              Privacy <br />
-              <span className="text-brand-amber italic">Manifesto.</span>
+              Data Architecture <br />
+              <span className="text-brand-amber italic">& Privacy.</span>
             </h1>
             <p className="text-xl lg:text-2xl font-normal text-white/40 leading-relaxed max-w-2xl border-l border-brand-amber/30 pl-8 ml-1 italic">
-              Architecture over promise. <br />
-              Logic over possession. <br />
-              Deterministic isolated certainty.
+              Enterprise-grade data stewardship. <br />
+              Engineered by default. <br />
+              Verifiable by design.
             </p>
           </header>
 
           <div className="space-y-40 lg:space-y-72">
-            {/* 01. Philosophical Purity */}
+            {/* 01. Enterprise Data Stewardship */}
             <section id="preamble" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">01. Philosophical Purity</h2>
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">01. Enterprise Data Stewardship</h2>
               <div className="prose prose-invert max-w-none">
                 <p className="text-2xl lg:text-4xl font-light text-white leading-relaxed mb-16">
-                  "Law is Reason, free from Passion." — At D-TUL, we hold that privacy is not an emotional right but an <strong className="text-brand-amber">engineered inevitability.</strong>
+                  "Law is Reason, free from Passion." — At D-TUL, we hold that data privacy is an <strong className="text-brand-amber">engineered reality,</strong> not a marketing promise.
                 </p>
                 <div className="space-y-8 text-lg lg:text-xl font-light leading-relaxed text-white/50">
                   <p>
-                    The modern surveillance economy operates on the "Passions" of convenience, prediction, and centralization. It relies on the surrender of data to central authorities under the guise of "Service." This centralization is a structural vulnerability—a violation of the clinical reason required for true institutional trust.
-                  </p>
-                  <p>
-                    D-TUL rejects the concept of "Trusted Third Parties." We believe that the only data you can truly protect is the data you do not possess. Our Privacy Manifesto is a declaration of clinical isolation. We provide the instruments of reason, but you retain the sovereign custody of the facts.
+                    We believe that true operational trust comes from verifiable data isolation, ensuring you retain sovereign custody over your business intelligence without compromising on powerful tooling.
                   </p>
                 </div>
               </div>
             </section>
 
-            {/* 02. Architectural Sovereignty */}
+            {/* 02. Data Minimization Protocol */}
             <section id="sovereignty" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">02. Architectural Sovereignty</h2>
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">02. Data Minimization Protocol</h2>
               <div className="prose prose-invert max-w-none">
                 <div className="bg-white/[0.02] border border-white/5 p-12 lg:p-20 mb-20 relative overflow-hidden group">
                   <div className="absolute top-0 right-0 p-4 opacity-10 font-mono text-[120px] leading-none pointer-events-none group-hover:opacity-20 transition-opacity">02</div>
-                  <h3 className="text-white font-mono text-[10px] uppercase tracking-widest mb-8 text-brand-amber">The Zero-Server Mandate</h3>
+                  <h3 className="text-white font-mono text-[10px] uppercase tracking-widest mb-8 text-brand-amber">The Minimization Mandate</h3>
                   <p className="text-2xl lg:text-3xl font-light text-white/80 leading-relaxed italic z-10 relative">
-                    "If a server receives your diagnostic profile, it has already been surrendered to discovery."
+                    "Maximum insight. Minimal ingestion."
                   </p>
                 </div>
                 <div className="space-y-8 text-lg font-light leading-relaxed text-white/50">
                   <p>
-                    The D-TUL platform is engineered on a rigid <strong className="text-white">Zero-Server Operation</strong> principle. Traditional SaaS compliance tools operate as data sinks—they ingest your marketing flows, terms of service, and internal risk scores to provide a cloud-side analysis. This model is a liability.
+                    The platform operates on a strict data minimization principle. We do not ingest the raw operational data required to answer your assessments; our diagnostic engine is designed to operate seamlessly without it.
                   </p>
                   <p>
-                    D-TUL ships the logic to the edge. When you execute an Assessment Kit, the diagnostic reasoning engine is downloaded as a static payload and executed entirely within your local browser's memory sandbox. Your specific diagnostic inputs—the "facts" of your case—never cross the network boundary.
+                    When you run an assessment, all logic is executed directly within your active session state, eliminating the need to transmit your private business workflows back to our central servers.
                   </p>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/5 border border-white/5 my-24 overflow-hidden">
                     <div className="bg-[#0f1115] p-10">
@@ -211,19 +208,16 @@ export default function PrivacyPage() {
               </div>
             </section>
 
-            {/* 03. Deterministic Privacy */}
+            {/* 03. Privacy by Default */}
             <section id="deterministic" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">03. Deterministic Privacy</h2>
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">03. Privacy by Default</h2>
               <div className="prose prose-invert max-w-none">
                 <p className="text-xl lg:text-2xl font-light text-white/80 leading-relaxed mb-16">
-                  D-TUL replaces "Best-Effort Policies" with <strong className="text-white">Deterministic Constraints.</strong> We are aligned with GDPR Article 25 (Privacy by Design) not as a checkbox, but as a technical impossibility of failure.
+                  We replace "Best-Effort Policies" with <strong className="text-white">Architectural Constraints.</strong>
                 </p>
                 <div className="space-y-8 text-lg font-light leading-relaxed text-white/50">
                   <p>
-                    Most privacy manifestos promise that "We will not look at your data." This is a promise of passion, prone to human error, subpoena, or breach. D-TUL provides a promise of Reason: <strong className="text-white">We CANNOT look at your data.</strong> 
-                  </p>
-                  <p>
-                    By architecting our instrumentation for local-only execution, we eliminate the very possibility of data surrendered in transit. This is "Privacy by Default" in its purest form. There are no opt-in toggles for data sharing, because the infrastructure for data sharing does not exist within the diagnostic toolkit.
+                    By minimizing the required data exchange natively within our application design, we achieve a baseline of security that removes centralized structural risk.
                   </p>
                   <div className="bg-brand-amber/[0.03] border border-brand-amber/10 p-12 rounded-sm my-16">
                     <h4 className="text-brand-amber font-mono text-[10px] uppercase tracking-widest mb-6">ISO 31700 / GDPR Mapping</h4>
@@ -238,16 +232,16 @@ export default function PrivacyPage() {
               </div>
             </section>
 
-            {/* 04. PII Isolation Protocol */}
+            {/* 04. Identity Segregation */}
             <section id="isolation" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">04. PII Isolation Protocol</h2>
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">04. Identity Segregation</h2>
               <div className="prose prose-invert max-w-none">
                 <p className="text-xl font-light text-white/80 leading-relaxed mb-16">
-                  D-TUL operates as a <strong className="text-white">Blind Instrument.</strong> We do not require, nor do we ingest, Personally Identifiable Information (PII) to execute diagnostic logic.
+                  D-TUL purposefully segregates <strong className="text-white">identity from analysis.</strong>
                 </p>
                 <div className="space-y-12 text-lg font-light leading-relaxed text-white/50">
                   <p>
-                    Traditional compliance platforms rely on "Identity Mapping"—linking risk scores to specific users, companies, and departments. This creates a high-value target for exfiltration. D-TUL's protocol enforces absolute isolation between the **Instrument** and the **Identity**.
+                    Our architecture ensures that diagnostic insights are never forcefully coupled with Personally Identifiable Information (PII) or internal corporate structure mappings.
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 font-mono text-[9px] uppercase tracking-[0.2em]">
                     <div className="border border-white/10 p-6 flex items-center justify-center text-center opacity-40">Zero User Registration</div>
@@ -261,148 +255,127 @@ export default function PrivacyPage() {
               </div>
             </section>
 
-            {/* 05. Statutory Registry */}
+            {/* 05. Compliance Mapping */}
             <section id="registry" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">05. Statutory Registry</h2>
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">05. Compliance Mapping</h2>
               <div className="prose prose-invert max-w-none">
-                <div className="overflow-x-auto no-scrollbar border border-white/5">
-                  <table className="w-full border-collapse font-mono text-[9px] uppercase tracking-widest min-w-[600px]">
-                    <thead className="bg-white/[0.03]">
-                      <tr>
-                        <th className="border-b border-white/10 p-6 text-left font-normal text-white/40">Statute Reference</th>
-                        <th className="border-b border-white/10 p-6 text-left font-normal text-white/40">Mandate Application</th>
-                        <th className="border-b border-white/10 p-6 text-left font-normal text-white/40">D-TUL Compliance Status</th>
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-white/5">
-                      <tr className="hover:bg-white/[0.01] transition-colors">
-                        <td className="p-6 text-brand-amber">GDPR Art. 25 & 32</td>
-                        <td className="p-6 opacity-60">Privacy by Design / Data Default</td>
-                        <td className="p-6 text-white font-medium">Deterministic Mastery</td>
-                      </tr>
-                      <tr className="hover:bg-white/[0.01] transition-colors">
-                        <td className="p-6 text-brand-amber">CCPA / CPRA 2024</td>
-                        <td className="p-6 opacity-60">Consumer Data Limit & Deletion</td>
-                        <td className="p-6 text-white font-medium">Automatic Purge</td>
-                      </tr>
-                      <tr className="hover:bg-white/[0.01] transition-colors">
-                        <td className="p-6 text-brand-amber">UK DMCCA 2024</td>
-                        <td className="p-6 opacity-60">Protection of Statutory Triggers</td>
-                        <td className="p-6 text-white font-medium">Blind Calculation</td>
-                      </tr>
-                      <tr className="hover:bg-white/[0.01] transition-colors">
-                        <td className="p-6 text-brand-amber">EU AI Act (Proposed)</td>
-                        <td className="p-6 opacity-60">Transparency & Human Autonomy</td>
-                        <td className="p-6 text-white font-medium">Logic Transparency</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            </section>
-
-            {/* 06. Third-Party Immunity */}
-            <section id="immunity" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">06. Third-Party Immunity</h2>
-              <div className="prose prose-invert max-w-none">
-                <p className="text-xl font-light text-white/80 leading-relaxed mb-16">
-                  D-TUL maintains a <strong className="text-white">Zero-Leakage Ecosystem.</strong> We do not share metadata, diagnostic scores, or session patterns with third-party LLM vendors or AdTech networks.
+                <p className="text-xl font-light text-white/80 leading-relaxed mb-8">
+                  While diagnostic analysis minimizes data transfer, any required <strong className="text-white">Compliance Reporting</strong> is explicitly recorded.
                 </p>
                 <div className="space-y-8 text-lg font-light leading-relaxed text-white/50">
                   <p>
-                    The greatest threat to contemporary privacy is the "Shadow Leakage" of enterprise data into LLM training sets (OpenAI, Google, Meta). By conducting all diagnostic logic locally, we ensure that your structural vulnerabilities are never used to train the very models that might later be used by regulators or competitors to identify them.
+                    When a user opts to request access or receive a report, we capture a minimal transactional receipt containing only:
                   </p>
-                  <div className="bg-brand-crimson/[0.03] border border-brand-crimson/10 p-12 rounded-sm my-16">
-                    <h4 className="text-brand-crimson font-mono text-[10px] uppercase tracking-widest mb-6 border-b border-brand-crimson/20 pb-4">Centralized AI Risk Alert</h4>
-                    <p className="text-sm opacity-70 leading-relaxed">
-                      Any compliance tool that utilizes "Cloud AI" for diagnostic assessment is essentially surrendering your vulnerability ledger to a third-party's weights. D-TUL is a deterministic alternative that operates in total isolation from the global AI training cycle.
-                    </p>
-                  </div>
+                  <ul className="list-none space-y-4 pl-0 py-8 border-y border-white/10 font-mono text-sm">
+                    <li className="flex items-start gap-4">
+                      <span className="text-brand-amber">01</span>
+                      <span className="text-white/80">Corporate Contact Information</span>
+                    </li>
+                    <li className="flex items-start gap-4">
+                      <span className="text-brand-amber">02</span>
+                      <span className="text-white/80">Requested Assessment Scope</span>
+                    </li>
+                    <li className="flex items-start gap-4">
+                      <span className="text-brand-amber">03</span>
+                      <span className="text-white/80">Standard Timestamp</span>
+                    </li>
+                  </ul>
+                  <p>
+                    We restrict analytical scores, risk categorizations, and narrative inputs from being attached to these preliminary registry entries. 
+                  </p>
                 </div>
               </div>
             </section>
 
-            {/* 07. The Discovery Shield */}
+            {/* 06. External Integrations */}
+            <section id="immunity" className="scroll-mt-60">
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">06. External Integrations</h2>
+              <div className="prose prose-invert max-w-none">
+                <div className="bg-brand-amber/[0.02] border border-brand-amber/20 p-10 mb-16">
+                  <p className="text-brand-amber font-mono text-sm mb-4">DATA POLICY:</p>
+                  <p className="text-xl font-light text-white/90">D-TUL restricts unnecessary third-party behavioral telemetry.</p>
+                </div>
+                <div className="space-y-8 text-lg font-light leading-relaxed text-white/50">
+                  <p>
+                    Our infrastructure minimizes the use of third-party observation networks. We focus purely on necessary application monitoring, avoiding invasive user journey tracking mechanisms.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* 07. Subpoena Defense */}
             <section id="shield" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">07. The Discovery Shield</h2>
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">07. Subpoena Defense</h2>
               <div className="prose prose-invert max-w-none">
-                <p className="text-xl font-light text-white/80 leading-relaxed mb-16 underline decoration-brand-amber/20 underline-offset-8 italic">
-                  Privacy is the ultimate <strong className="text-white font-normal underline-none">Legal Defense.</strong>
+                <p className="text-2xl font-light text-white leading-relaxed mb-12 italic">
+                  Robust architecture is the best defense against overbroad discovery.
                 </p>
-                <div className="space-y-12 text-lg font-light leading-relaxed text-white/50">
+                <div className="space-y-8 text-lg font-light leading-relaxed text-white/50">
                   <p>
-                    In the event of a regulatory inquiry or third-party litigation, a centralized compliance database is a liability. It represents a discoverable trail of "Prior Knowledge" regarding technical vulnerabilities. If a regulator subpoenas a traditional SaaS provider, your entire risk history is rendered transparent to the prosecution.
+                    In the event of a regulatory inquiry, our data minimization practices ensure that we only possess what is strictly necessary to run the service. There is no centralized shadow database of your proprietary operational risk.
                   </p>
                   <p>
-                    D-TUL eliminates this vector. Because we never possess your diagnostic data, we cannot be used as a conduit for discovery. Your use of our clinical instruments remains a private, internal engineering workflow.
+                    We provide the analytical toolkit; you retain control of the resulting insights.
                   </p>
                 </div>
               </div>
             </section>
 
-            {/* 08. Clinical Audit Protocol */}
+            {/* 08. Audit Protocol */}
             <section id="audit" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">08. Clinical Audit Protocol</h2>
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">08. Audit Protocol</h2>
               <div className="prose prose-invert max-w-none">
-                <p className="text-xl font-light text-white/80 leading-relaxed mb-16">
-                  Certainty must be <strong className="text-white">Verifiable.</strong> D-TUL encourages clinical audits of our local execution environment to prove our zero-transmittal claims.
+                <p className="text-xl font-light text-white/80 leading-relaxed mb-12">
+                  To ensure adherence to our minimization mandate, D-TUL enforces strict engineering standards.
                 </p>
-                <div className="space-y-12 text-lg font-light leading-relaxed text-white/50">
-                  <p>
-                    Transparency is not a marketing promise; it is a technical reality. Any security or legal team can verify D-TUL's isolation by monitoring the "Network" tab of their browser's developer tools during an active assessment session.
-                  </p>
-                  <div className="bg-zinc-900 border border-white/5 p-10 lg:p-16 rounded-sm my-16 shadow-2xl">
-                    <div className="flex items-center gap-2 mb-10 opacity-40">
-                      <div className="w-2 h-2 rounded-full bg-brand-amber"></div>
-                      <h4 className="text-brand-amber font-mono text-[10px] uppercase tracking-[0.3em]">Protocol Verification Steps</h4>
-                    </div>
-                    <ol className="list-decimal list-inside space-y-6 font-mono text-[11px] uppercase tracking-widest text-white/60">
-                      <li>Initialize D-TUL Assessment Kit (Local Runtime).</li>
-                      <li>Open Browser Developer Console (F12).</li>
-                      <li>Activate 'Network' Traffic Monitor Layer.</li>
-                      <li>Execute a complete diagnostic lifecycle.</li>
-                      <li>Result: Zero (0) outbound requests to D-TUL servers.</li>
-                    </ol>
+                <div className="bg-[#0f1115] border border-white/5 p-8 font-mono text-sm text-white/60 space-y-6">
+                  <div className="flex items-start gap-4">
+                    <span className="text-brand-amber shrink-0">&gt;</span>
+                    <p><strong className="text-white">Dependency Management:</strong> All libraries are audited to prevent supply-chain data leaks and telemetry injection.</p>
+                  </div>
+                  <div className="flex items-start gap-4">
+                    <span className="text-brand-amber shrink-0">&gt;</span>
+                    <p><strong className="text-white">Data Lifecycle Review:</strong> Regular internal audits verify that persistent storage only contains explicitly authorized records.</p>
                   </div>
                 </div>
               </div>
             </section>
 
-            {/* 09. Zero-Persistence */}
+            {/* 09. Retention Constraints */}
             <section id="retention" className="scroll-mt-60">
-              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">09. Zero-Persistence</h2>
+              <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12">09. Retention Constraints</h2>
               <div className="prose prose-invert max-w-none">
-                <p className="text-xl font-light text-white/80 leading-relaxed mb-16">
-                  D-TUL maintains a clinical <strong className="text-white">Zero-Persistence Policy.</strong> Every diagnostic session is ephemeral by design, leaving no residue on our infrastructure.
+                <p className="text-lg font-light leading-relaxed text-white/50 mb-12">
+                  We reject indefinite data retention. Operational analytics are bounded strictly to the active session wherever possible. Where persistence is required for account function or delivery, structural lifecycle bounds are applied automatically to ensure stale data is purged.
                 </p>
-                <div className="space-y-12 text-lg font-light leading-relaxed text-white/50">
-                  <p>
-                    When a user closes a D-TUL diagnostic environment, the internal state stored in the browser's volatile memory (RAM) is instantly purged. We do not utilize persistent `localStorage` or server-side caching to re-identify results across sessions.
-                  </p>
-                  <p>
-                    This "Clean-State" architecture ensures that each assessment is a fresh execution of logic, unburdened by historical context that might create a trail for external discovery. You are the sole custodian of your results.
-                  </p>
-                </div>
               </div>
             </section>
 
-            {/* 10. Institutional Duty */}
+            {/* 10. Operational Transparency */}
             <section id="accountability" className="scroll-mt-60 pb-40 lg:pb-64">
               <h2 className="text-brand-amber font-mono text-[10px] sm:text-xs uppercase tracking-widest sm:tracking-[0.4em] mb-8 lg:mb-12 flex items-center gap-6">
                 <span className="w-12 h-px bg-brand-amber/30"></span>
-                10. Institutional Duty
+                10. Operational Transparency
               </h2>
               <div className="prose prose-invert max-w-none translate-y-4">
-                <p className="text-2xl lg:text-4xl font-light text-white leading-relaxed mb-32 italic opacity-90">
-                  "The instrument of reason requires a sovereign hand to wield it."
+                <p className="text-2xl lg:text-4xl font-light text-white leading-relaxed mb-16 italic opacity-90">
+                  <strong className="text-brand-amber">Sovereign Accountability.</strong>
                 </p>
+                <div className="space-y-8 text-lg font-light leading-relaxed text-white/50 mb-32">
+                  <p>
+                    By engaging with D-TUL, you command your own data flow. Our role is to provide powerful, scalable insights. Your role is to apply those insights securely within your environment. 
+                  </p>
+                  <p>
+                    We provide the engineering; you retain control. This is the foundation of modern enterprise trust.
+                  </p>
+                </div>
                 <div className="pt-24 border-t border-white/5 grid grid-cols-1 md:grid-cols-2 gap-16">
                   <div className="max-w-xs font-mono text-[9px] uppercase tracking-widest leading-loose opacity-30">
-                    This document serves as a clinical declaration of technical constraints and statutory positioning. It represents the V5 Aristotle-Pivot operational standard. All protocols active.
+                    This document serves as a standard declaration of technical constraints and positioning. It represents the Professional-Pivot operational standard. All protocols active.
                   </div>
                   <div className="text-right font-display text-3xl lg:text-5xl italic text-white flex flex-col gap-2 group">
-                    <span className="group-hover:text-brand-amber transition-colors duration-700">Law is Reason.</span>
-                    <span className="opacity-40 group-hover:opacity-100 transition-all duration-700 delay-300">Engineering is Truth.</span>
+                    <span className="group-hover:text-brand-amber transition-colors duration-700">Enterprise Scale.</span>
+                    <span className="opacity-40 group-hover:opacity-100 transition-all duration-700 delay-300">Engineered Trust.</span>
                   </div>
                 </div>
               </div>

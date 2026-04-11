@@ -61,10 +61,10 @@ export default function Home() {
           <div className="font-mono text-[10px] text-text-muted space-y-4 mb-16 tracking-[0.3em] uppercase flex flex-col items-center max-w-2xl mx-auto">
             <div className="flex items-center gap-4">
               <span className="w-2 h-2 rounded-full bg-brand-crimson animate-pulse" />
-              ARISTOTLE — INTEGRATING CERTAINTY INTO BUSINESS OPERATIONS.
+              CERTAINTY AT SCALE.
             </div>
             <p className="text-text-secondary normal-case tracking-widest leading-loose font-light md:text-sm">
-              Stop sacrificing velocity for compliance. We map regulatory complexity into deterministic protocols, accelerating core operations while eliminating structural legal risk.
+              Stop sacrificing business velocity for compliance. We map regulatory complexity into streamlined, deterministic workflows, accelerating your core operations while mitigating structural risks.
             </p>
           </div>
 
@@ -103,12 +103,12 @@ export default function Home() {
               The Architecture of <span className="text-brand-crimson">Certainty.</span>
             </h2>
             <p className="text-text-secondary text-lg md:text-xl font-light leading-relaxed max-w-3xl mx-auto">
-              D-TUL is a compliance intelligence platform. We provide the diagnostic instruments to identify risk and the technical playbooks to resolve it.
+              D-TUL is an engineering-first compliance platform. We provide the diagnostic tools to identify exposure and the standard operating procedures to resolve it securely.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
-            {/* Free Tactic */}
+            {/* Diagnostic Assessment */}
             <div className="bg-[#16181D]/40 p-10 border border-white/5 hover:border-brand-crimson/30 transition-all group">
               <div className="flex items-center gap-4 mb-6">
                 <Binary className="w-6 h-6 text-brand-crimson" />
@@ -116,22 +116,22 @@ export default function Home() {
               </div>
               <h3 className="text-white text-2xl font-display uppercase tracking-widest mb-4">Assessments</h3>
               <p className="text-text-secondary font-light leading-loose mb-8">
-                Run our deterministic scanners to map your current technical workflows directly against published regulatory mandates. Zero data surrender. 100% local execution.
+                Identify risk across your operational footprint instantly. Our diagnostic engine evaluates your workflows against current mandates, delivering actionable exposure reports.
               </p>
               <Link href="/assessments" data-track="card_run_assessment" className="text-brand-crimson font-mono text-xs uppercase tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all">
                 Run Assessment <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
 
-            {/* Paid Tactic */}
+            {/* Implementation Resources */}
             <div className="bg-[#16181D]/40 p-10 border border-white/5 hover:border-white/20 transition-all group">
               <div className="flex items-center gap-4 mb-6">
                 <ShieldCheck className="w-6 h-6 text-white" />
                 <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-text-muted">Phase 02: Implementation</span>
               </div>
-              <h3 className="text-white text-2xl font-display uppercase tracking-widest mb-4">Premium Resources</h3>
+              <h3 className="text-white text-2xl font-display uppercase tracking-widest mb-4">Standardized Frameworks</h3>
               <p className="text-text-secondary font-light leading-loose mb-8">
-                Acquire the exact technical specifications, code snippets, and legal templates required to resolve identified vulnerabilities. Professional-grade implementation assets.
+                Deploy operational fixes. From technical configurations to policy frameworks, access professional-grade assets designed to securely resolve identified vulnerabilities.
               </p>
               <Link href="/resources" data-track="card_browse_resources" className="text-white font-mono text-xs uppercase tracking-widest flex items-center gap-2 group-hover:gap-4 transition-all">
                 Browse Resources <ArrowRight className="w-4 h-4" />
@@ -155,7 +155,7 @@ export default function Home() {
                   <span className="text-brand-crimson">Compliance Agents.</span>
                 </h3>
                 <p className="text-text-secondary font-light leading-relaxed max-w-lg">
-                  Beyond static assessments. We are building autonomous monitors that sit inside your stack and flag regulatory drift in real-time. Join the waitlist for priority access.
+                  Beyond static monitoring. We are engineering intelligent agents designed to securely integrate with your infrastructure to detect regulatory drift in real-time. Join the waitlist for priority access.
                 </p>
                 <p className="mt-4 text-[10px] font-mono text-text-muted uppercase tracking-[0.2em]">
                   Priority Access: Q3 2026 Batch
@@ -194,18 +194,18 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 text-left border-t border-white/5 pt-24 pb-12">
             <div className="flex flex-col gap-4">
               <Binary className="w-8 h-8 text-brand-crimson mb-2" />
-              <h4 className="text-white font-mono uppercase tracking-[0.15em] text-sm">Deterministic Logic</h4>
-              <p className="text-text-muted text-sm leading-relaxed">Questions are mapped directly to statutory citations. No AI hallucinations, no estimates. Pure legal boolean architecture.</p>
+              <h4 className="text-white font-mono uppercase tracking-[0.15em] text-sm">Deterministic Workflows</h4>
+              <p className="text-text-muted text-sm leading-relaxed">Every assessment maps to specific statutory requirements. No estimates, no black-box AI algorithms—just clear, logic-based regulatory mapping.</p>
             </div>
             <div className="flex flex-col gap-4">
               <ShieldCheck className="w-8 h-8 text-brand-crimson mb-2" />
-              <h4 className="text-white font-mono uppercase tracking-[0.15em] text-sm">Zero-Server Operation</h4>
-              <p className="text-text-muted text-sm leading-relaxed">Your answers never leave your device. The assessment engine executes entirely locally. Zero data surrender.</p>
+              <h4 className="text-white font-mono uppercase tracking-[0.15em] text-sm">Verifiable Citations</h4>
+              <p className="text-text-muted text-sm leading-relaxed">Every identified risk traces back directly to published legislation, allowing your engineering and operational teams to verify exposure independently.</p>
             </div>
             <div className="flex flex-col gap-4">
               <Scale className="w-8 h-8 text-brand-crimson mb-2" />
-              <h4 className="text-white font-mono uppercase tracking-[0.15em] text-sm">Clinical Precision</h4>
-              <p className="text-text-muted text-sm leading-relaxed">Every generated risk exposure correlates to a specific legal penalty cap, giving you exact structural awareness.</p>
+              <h4 className="text-white font-mono uppercase tracking-[0.15em] text-sm">Operational Precision</h4>
+              <p className="text-text-muted text-sm leading-relaxed">Streamlined diagnostic outputs provide exact structural awareness, allowing you to prioritize workflows and deploy remedies efficiently.</p>
             </div>
           </div>
 

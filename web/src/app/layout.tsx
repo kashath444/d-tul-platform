@@ -28,7 +28,6 @@ export const metadata: Metadata = {
 import { Header } from "@/components/Header";
 import { Footer, ConsentBanner } from "@/components/Footer";
 import { AnalyticsProvider } from "@/components/AnalyticsProvider";
-import { AuthProvider } from "@/components/AuthProvider";
 
 
 export default function RootLayout({
@@ -41,17 +40,14 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${outfit.variable} ${jetbrainsMono.variable} antialiased selection:bg-brand-crimson selection:text-white`}
       >
-        <AuthProvider>
-          <AnalyticsProvider />
-          <Header />
-          <main className="min-h-screen pt-20">
-            {children}
-          </main>
-          <Footer />
-          <ConsentBanner />
-        </AuthProvider>
+        <AnalyticsProvider />
+        <Header />
+        <main className="min-h-screen pt-20">
+          {children}
+        </main>
+        <Footer />
+        <ConsentBanner />
       </body>
     </html>
   );
 }
-

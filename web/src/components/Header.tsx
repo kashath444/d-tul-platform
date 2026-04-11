@@ -2,12 +2,10 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { Menu, X, User, LogOut } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { CATEGORIES } from "@/data/categories";
-import { useSession, signIn, signOut } from "next-auth/react";
 
 export function Header() {
-  const { data: session, status } = useSession();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
@@ -52,47 +50,19 @@ export function Header() {
             <Link href="/journal" className="h-20 flex items-center text-[10px] font-mono tracking-[0.25em] uppercase text-text-muted hover:text-white transition-colors">
               JOURNAL
             </Link>
-            <Link href="/agents" className="h-20 flex items-center text-[10px] font-mono tracking-[0.25em] uppercase text-text-muted hover:text-brand-crimson transition-colors">
-              AGENTS
-            </Link>
           </nav>
 
           <div className="hidden md:flex items-center h-20 gap-6">
-            {status === "authenticated" ? (
-              <div className="flex items-center gap-6">
-                <div className="flex items-center gap-2 group cursor-default">
-                  <User className="w-3.5 h-3.5 text-text-muted group-hover:text-brand-crimson transition-colors" />
-                  <span className="text-[10px] font-mono tracking-[0.2em] uppercase text-text-muted group-hover:text-white transition-colors">
-                    {session.user?.name || "Verified ID"}
-                  </span>
-                </div>
-                <button 
-                  onClick={() => signOut()}
-                  className="flex items-center gap-2 text-text-muted hover:text-brand-crimson transition-colors"
-                >
-                  <LogOut className="w-3.5 h-3.5" />
-                  <span className="text-[9px] font-mono tracking-[0.2em] uppercase">Exit</span>
-                </button>
-              </div>
-            ) : (
-              <button 
-                onClick={() => signIn()}
-                className="flex items-center gap-3 group px-6 py-2 border border-white/5 hover:border-brand-crimson/50 transition-colors"
-              >
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-crimson/40 animate-pulse" />
-                <span className="text-[10px] font-mono tracking-[0.2em] uppercase text-white/70 group-hover:text-brand-crimson transition-colors">Client Login</span>
-              </button>
-            )}
-            
             <Link href="/assessments" className="flex items-center gap-3 group px-6 py-2 bg-brand-crimson/10 border border-brand-crimson/30 hover:bg-brand-crimson/20 transition-all duration-300">
               <span className="w-1.5 h-1.5 rounded-full bg-brand-crimson group-hover:scale-125 transition-transform" />
-              <span className="text-[10px] font-mono tracking-[0.2em] uppercase text-white">Engage Protocol</span>
+              <span className="text-[10px] font-mono tracking-[0.2em] uppercase text-white">Run Assessment</span>
             </Link>
           </div>
 
           <button 
-            className="md:hidden text-text-muted hover:text-white p-2 transition-colors"
+            className="md:hidden text-text-muted hover:text-white p-2 transition-colors cursor-pointer"
             onClick={() => setMobileMenuOpen(true)}
+            aria-label="Open navigation menu"
           >
             <Menu className="w-5 h-5" />
           </button>
@@ -107,7 +77,7 @@ export function Header() {
               <span className="text-brand-crimson font-mono font-bold text-lg leading-none">/</span>
               D-TUL
             </Link>
-            <button onClick={() => setMobileMenuOpen(false)} className="text-text-muted hover:text-white transition-colors">
+            <button onClick={() => setMobileMenuOpen(false)} className="text-text-muted hover:text-white transition-colors cursor-pointer" aria-label="Close navigation menu">
               <X className="w-6 h-6" />
             </button>
           </div>
@@ -116,7 +86,6 @@ export function Header() {
             <Link href="/resources" onClick={() => setMobileMenuOpen(false)} className="text-xl font-mono uppercase tracking-[0.2em] text-white">Resources</Link>
             <Link href="/trust" onClick={() => setMobileMenuOpen(false)} className="text-xl font-mono uppercase tracking-[0.2em] text-white">Trust</Link>
             <Link href="/journal" onClick={() => setMobileMenuOpen(false)} className="text-xl font-mono uppercase tracking-[0.2em] text-white">Journal</Link>
-            <Link href="/agents" onClick={() => setMobileMenuOpen(false)} className="text-xl font-mono uppercase tracking-[0.2em] text-brand-crimson">Agents</Link>
             
             <div className="mt-12 pt-12 border-t border-white/5">
               <Link href="/assessments" onClick={() => setMobileMenuOpen(false)} className="inline-flex items-center gap-3 px-8 py-4 border border-brand-crimson/30 hover:border-brand-crimson transition-colors">

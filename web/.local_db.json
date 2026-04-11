@@ -25,6 +25,31 @@
       },
       "id": "8d449835-e890-46d9-a560-f8b5215fc849",
       "timestamp": "2026-04-07T09:51:01.739Z"
+    },
+    {
+      "url": "/assessments/cancel-score",
+      "score": 100,
+      "exposure": 0,
+      "instrument": "cancel-score",
+      "data": {
+        "responses": {
+          "q1_click_to_cancel": true,
+          "q2_consent": true,
+          "q3_retention": true,
+          "q4_disclosure_timing": true,
+          "q5_annual_reminder": true
+        },
+        "raw_answers": {
+          "q1_click_to_cancel": 0,
+          "q2_consent": 0,
+          "q3_retention": 0,
+          "q4_disclosure_timing": 0,
+          "q5_annual_reminder": 0
+        },
+        "calculated_at": "2026-04-08T21:07:43.507Z"
+      },
+      "id": "7277d1ac-078a-45a8-afea-2f4ca02af907",
+      "timestamp": "2026-04-08T21:07:43.507Z"
     }
   ],
   "interactions": [
@@ -7531,6 +7556,3249 @@
         "y": 727,
         "uid": "hero_final_verified@dtul.com",
         "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "fd40a242-8f56-4a15-8371-94c3607047d4",
+      "ev": "fingerprint",
+      "ts": 1775584472745,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+        "res": "1680x1050",
+        "mem": 16,
+        "cpu": 7,
+        "con": "unknown",
+        "lat": "unknown",
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 1,
+          "chg": true
+        },
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "24a50948-1404-49f5-a88c-85fe333727cc",
+      "ev": "view",
+      "ts": 1775584472745,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "4cf598de-0999-4a8d-97b9-90471214d982",
+      "ev": "engagement",
+      "ts": 1775584472745,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "type": "ghost_flush",
+        "count": 2,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "8399e9b8-77fc-4c2b-9a29-292197636cb1",
+      "ev": "cursor",
+      "ts": 1775584473170,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "x": 563,
+        "y": 28,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "41c9b15c-ba99-4288-8dcd-e53b42c09f06",
+      "ev": "cursor",
+      "ts": 1775584480811,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "x": 611,
+        "y": 246,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "9b780ff9-229b-4972-a55a-4d65d10f92d6",
+      "ev": "scroll",
+      "ts": 1775584484188,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "1d591ccf-b88b-4077-a8f9-a832ba93573c",
+      "ev": "scroll",
+      "ts": 1775584485187,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "f30bc599-9a9d-47e1-b7ef-48e64b93bd9b",
+      "ev": "scroll",
+      "ts": 1775584486757,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a11c3969-39d7-41e7-88e1-7328e46c0c87",
+      "ev": "cursor",
+      "ts": 1775584487506,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "meta": {
+        "x": 1050,
+        "y": 133,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "27bea5ad-16a0-4feb-933f-f9a65e007405",
+      "ev": "click",
+      "ts": 1775584487924,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/",
+      "el": "A",
+      "meta": {
+        "type": "standard",
+        "x": 1265,
+        "y": 39,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "79634807-181c-44cf-9c06-b83c7e7399bb",
+      "ev": "scroll",
+      "ts": 1775584490083,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "01a892ac-d851-4b61-9d17-db480fbc346b",
+      "ev": "scroll",
+      "ts": 1775584491110,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "654c09a7-6560-4711-a387-82b3d65113e9",
+      "ev": "scroll",
+      "ts": 1775584491403,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "1be15113-5ddd-42cd-884c-2978c5f77ac1",
+      "ev": "scroll",
+      "ts": 1775584493015,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "23937db4-d9ee-4006-9232-df4d40c61afb",
+      "ev": "scroll",
+      "ts": 1775584493111,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "475ce2cf-0803-449c-963d-0bc05cbc555c",
+      "ev": "scroll",
+      "ts": 1775584493278,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a8f824f3-d57e-45ea-bdfe-3dca37882ab2",
+      "ev": "scroll",
+      "ts": 1775584494909,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "f6fbc99e-2094-4a8a-a675-b2224ae00326",
+      "ev": "scroll",
+      "ts": 1775584495055,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b890aa8e-b8ce-45fa-9d76-b2b7ddb94ecf",
+      "ev": "cursor",
+      "ts": 1775584495840,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 1032,
+        "y": 196,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "29826035-97de-4c75-acdd-030e22d105fc",
+      "ev": "click",
+      "ts": 1775584496948,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 66,
+        "y": 706,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "4ec95ed6-d7b1-4292-8d83-93b6ec79bd0b",
+      "ev": "cursor",
+      "ts": 1775584500304,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 349,
+        "y": 498,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "4eda6e09-3636-4bb8-9c19-dfbc9ef2d705",
+      "ev": "click",
+      "ts": 1775584501909,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 1161,
+        "y": 272,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "ed75346f-986e-49f5-874d-ac95545189a6",
+      "ev": "cursor",
+      "ts": 1775584502477,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 1160,
+        "y": 272,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "ee90bc2c-41c1-404f-bc44-7a6f490a26ab",
+      "ev": "click",
+      "ts": 1775584504371,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 353,
+        "y": 260,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "fcb71885-a0b2-4f01-bd0d-8c7eae57b9f2",
+      "ev": "cursor",
+      "ts": 1775584504561,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 360,
+        "y": 262,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "344f1ded-0068-4639-aef3-2ab4471d806b",
+      "ev": "cursor",
+      "ts": 1775584506825,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 1024,
+        "y": 260,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "4b4cf33c-aeed-4971-a9c6-5ca87e84444b",
+      "ev": "engagement",
+      "ts": 1775584507061,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "83b38ae9-1132-40d4-8125-16a503f0bc6c",
+      "ev": "engagement",
+      "ts": 1775584511300,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "6e904763-9dcf-4079-90b7-d29ecefb5e73",
+      "ev": "cursor",
+      "ts": 1775584511324,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 1523,
+        "y": 712,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "9306533d-7bf1-4357-89cd-3cbf1a2eeff4",
+      "ev": "engagement",
+      "ts": 1775584512246,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "32df0872-1bf9-414d-ae1b-9afdf5c85d74",
+      "ev": "engagement",
+      "ts": 1775584515101,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "755ca902-304c-42ea-82a4-534efef8030e",
+      "ev": "cursor",
+      "ts": 1775584515263,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 1337,
+        "y": 4,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "c79eb1f9-ab10-44f3-ba71-d6bcb6092cf5",
+      "ev": "click",
+      "ts": 1775584516841,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 172,
+        "y": 56,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "2c0b87e2-29a8-4122-8465-72868153cbfd",
+      "ev": "cursor",
+      "ts": 1775584517436,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 174,
+        "y": 61,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "be050ce4-9fa2-4f06-8cdf-26008bc981d4",
+      "ev": "cursor",
+      "ts": 1775584522335,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 350,
+        "y": 568,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "95900bfe-bd49-4f37-b396-28719d31129a",
+      "ev": "engagement",
+      "ts": 1775584522684,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "5bc7ae06-eded-4260-90d8-4c433605780a",
+      "ev": "cursor",
+      "ts": 1775584571859,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 384,
+        "y": 329,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "d0545ab5-6421-4e24-a486-993f8a4633a8",
+      "ev": "scroll",
+      "ts": 1775584572775,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "d189bcf0-ac96-4cc2-a430-aa7278d5221c",
+      "ev": "scroll",
+      "ts": 1775584573052,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "45973c0b-a6d9-431c-89e7-46cb588b8721",
+      "ev": "scroll",
+      "ts": 1775584574067,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 100,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "2eae348b-9f0d-4733-a626-eafaecfff6f8",
+      "ev": "cursor",
+      "ts": 1775584576523,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 221,
+        "y": 334,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "202e4d23-0a78-44f8-a163-bab1d4fd731b",
+      "ev": "engagement",
+      "ts": 1775584577186,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "77d799cc-7f95-404b-a4bb-c69efdfd0895",
+      "ev": "click",
+      "ts": 1775584577252,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 317,
+        "y": 47,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "25aed3a2-b103-49af-97e1-5f4597c39743",
+      "ev": "click",
+      "ts": 1775584578109,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "el": "A",
+      "meta": {
+        "type": "standard",
+        "x": 106,
+        "y": 365,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "cbd44556-a86c-4013-b88b-fb1a04f0c908",
+      "ev": "cursor",
+      "ts": 1775584579521,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/journal",
+      "meta": {
+        "x": 217,
+        "y": 330,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "ff4bc005-3d9d-4abe-b760-e761c2b5c305",
+      "ev": "click",
+      "ts": 1775584580047,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/journal",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 323,
+        "y": 38,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a4964fee-6f82-44f9-a51e-7695e2143a5b",
+      "ev": "click",
+      "ts": 1775584581415,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/journal",
+      "el": "A",
+      "meta": {
+        "type": "standard",
+        "x": 83,
+        "y": 301,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "eb64d7d8-88a0-4a10-b57e-258e6099eaec",
+      "ev": "cursor",
+      "ts": 1775584581700,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "meta": {
+        "x": 103,
+        "y": 296,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "617cdb4e-06b6-40af-90fd-a158e68adc6f",
+      "ev": "cursor",
+      "ts": 1775584592486,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "meta": {
+        "x": 195,
+        "y": 300,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "412b9401-8726-462a-8854-cba0d766f00f",
+      "ev": "scroll",
+      "ts": 1775584594676,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "054b507f-f9fb-4307-a4a9-3f4a357d5f00",
+      "ev": "scroll",
+      "ts": 1775584596044,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "1a57f97f-6868-462a-bd56-2f5a3684b2d1",
+      "ev": "scroll",
+      "ts": 1775584598037,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "597b52d8-9a53-4bc7-ac3d-c9f78fbdc2bb",
+      "ev": "cursor",
+      "ts": 1775584602769,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "meta": {
+        "x": 284,
+        "y": 301,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "132f499e-e8fa-4dfd-aaec-43da4f85e1d7",
+      "ev": "click",
+      "ts": 1775584603504,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 323,
+        "y": 39,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "71ca7937-bbfc-44dc-9814-f3740de5ce91",
+      "ev": "click",
+      "ts": 1775584604174,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 129,
+        "y": 149,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "98e06b3d-ce84-4d8e-8a30-81466d592416",
+      "ev": "click",
+      "ts": 1775584604621,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/trust",
+      "el": "A",
+      "meta": {
+        "type": "standard",
+        "x": 130,
+        "y": 162,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a094afa9-30a1-427d-8ea8-1d77d12d3fbe",
+      "ev": "cursor",
+      "ts": 1775584605127,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 134,
+        "y": 167,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a3140f66-2433-4136-a9bf-9bebf080698f",
+      "ev": "scroll",
+      "ts": 1775584606990,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "c3285a44-8a74-4d50-b155-793419a0e664",
+      "ev": "cursor",
+      "ts": 1775584608542,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 183,
+        "y": 264,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "dfc08aa0-05b7-497a-a1f8-e83da637f579",
+      "ev": "scroll",
+      "ts": 1775584609467,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "6c7a2e09-a859-4c5c-8a37-327f53cc4431",
+      "ev": "scroll",
+      "ts": 1775584609802,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "c16d9886-fb28-4de8-908e-0cd2d1f63289",
+      "ev": "scroll",
+      "ts": 1775584610469,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "72763dd8-9103-4e53-99e4-84525ba6e5e9",
+      "ev": "scroll",
+      "ts": 1775584611315,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 100,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "253f667c-0742-46f0-89e5-1b76e37e3e33",
+      "ev": "cursor",
+      "ts": 1775584612931,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 318,
+        "y": 356,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "385bbc2c-8350-4845-a899-c4668b2658f7",
+      "ev": "engagement",
+      "ts": 1775584613646,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "2a136985-0c0d-422c-ba17-5ab7a75c931c",
+      "ev": "engagement",
+      "ts": 1775585065262,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b8e5e7ec-ded6-403a-9ca2-f24410d49d4f",
+      "ev": "cursor",
+      "ts": 1775585066243,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 369,
+        "y": 312,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b980210b-59fc-4b6e-b5a2-1237f3eb255c",
+      "ev": "scroll",
+      "ts": 1775585068813,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b65fe0d8-20b3-4932-ba1d-8e4b1ce668a8",
+      "ev": "cursor",
+      "ts": 1775585070816,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "x": 332,
+        "y": 296,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "c6111d01-7586-421c-be85-b982027ef29d",
+      "ev": "engagement",
+      "ts": 1775585072173,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "bd4a54a8-a3b8-464e-9c2a-af334c118c2c",
+      "ev": "engagement",
+      "ts": 1775585356294,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "19aed339-bf32-4677-9777-21dcd1f68e20",
+      "ev": "engagement",
+      "ts": 1775585356418,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "da8006b8-feb9-4db8-b726-e6f8367eaf1d",
+      "ev": "engagement",
+      "ts": 1775585361284,
+      "sid": "sid-5uqg7xadkd7mnox5fgz",
+      "url": "/assessments",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b2db8800-fda3-43ce-8b23-8430bbb56cc5",
+      "ev": "fingerprint",
+      "ts": 1775682360078,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.59,
+          "chg": true
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "a510a1e9-dba9-4049-83c6-2f13f8adb85a",
+      "ev": "view",
+      "ts": 1775682360078,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "d6a3ae82-9ba6-405f-9d06-825e712aa179",
+      "ev": "engagement",
+      "ts": 1775682360079,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "type": "ghost_flush",
+        "count": 2,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "c8cc795b-7e68-429d-89be-54a08a34ad0e",
+      "ev": "fingerprint",
+      "ts": 1775682360205,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.59,
+          "chg": false
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "8e36ba91-28ea-42ea-bd1d-6d327fb16b86",
+      "ev": "view",
+      "ts": 1775682360205,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "a5b0a304-a541-4096-99c5-7642badef469",
+      "ev": "scroll",
+      "ts": 1775682379609,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "depth": 25,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "25799b66-9eb9-4c81-a757-e0ddb471f708",
+      "ev": "scroll",
+      "ts": 1775682384331,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "depth": 50,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "607c22e6-e9ad-47af-a90b-5757088f18c7",
+      "ev": "scroll",
+      "ts": 1775682384790,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "depth": 75,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "b76fd06d-ab46-483f-9d95-0bfafa69c629",
+      "ev": "scroll",
+      "ts": 1775682385248,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "depth": 100,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "d65c80eb-a784-47f2-9e72-b352bac53c40",
+      "ev": "engagement",
+      "ts": 1775682392256,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "state": "blur",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "2b2a0d39-9910-4dfa-a6ae-ba8f63a65f41",
+      "ev": "engagement",
+      "ts": 1775682392256,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/",
+      "meta": {
+        "state": "blur",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "cb95a192-6c4f-4a18-94f4-f0516b15474c",
+      "ev": "fingerprint",
+      "ts": 1775682392405,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/hipaa-basics",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.58,
+          "chg": true
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "c5a78a8c-01c4-42b7-989b-ececeebab0c7",
+      "ev": "view",
+      "ts": 1775682392405,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/hipaa-basics",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "b4d573e9-0381-498b-bed9-3a5d4599c5c8",
+      "ev": "engagement",
+      "ts": 1775682392406,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/hipaa-basics",
+      "meta": {
+        "type": "ghost_flush",
+        "count": 2,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "918f7541-8c9e-428e-b8da-5705ae20bc23",
+      "ev": "fingerprint",
+      "ts": 1775682392426,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/hipaa-basics",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.58,
+          "chg": true
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "ea9f7743-a9d3-4c15-b392-d33fea67b2ae",
+      "ev": "view",
+      "ts": 1775682392426,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/hipaa-basics",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "e1cf2fa2-5e33-4efa-8b62-149f2448b597",
+      "ev": "fingerprint",
+      "ts": 1775682395601,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.58,
+          "chg": false
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "e391bd53-04b1-480d-a909-415771ea624e",
+      "ev": "view",
+      "ts": 1775682395601,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "9188330f-deff-4a1e-b477-dcdb1b25459d",
+      "ev": "engagement",
+      "ts": 1775682395601,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments",
+      "meta": {
+        "type": "ghost_flush",
+        "count": 2,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "f09044d1-97ac-4a73-b53b-84aae0db1b3d",
+      "ev": "fingerprint",
+      "ts": 1775682395682,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.58,
+          "chg": false
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "4b23e64e-c389-46e3-9a7e-6a1c5ee7da98",
+      "ev": "view",
+      "ts": 1775682395682,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "311b71e0-6888-4880-9a83-aca2f08ce3e5",
+      "ev": "scroll",
+      "ts": 1775682405817,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments",
+      "meta": {
+        "depth": 25,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "ffc19a94-e292-4593-880a-a0507f2e116d",
+      "ev": "engagement",
+      "ts": 1775682410241,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments",
+      "meta": {
+        "state": "blur",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "70eb1a8e-1ae1-427c-8ae0-3ef20be25a91",
+      "ev": "engagement",
+      "ts": 1775682410241,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments",
+      "meta": {
+        "state": "blur",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "76e753f7-bf11-4593-8191-bda45886839a",
+      "ev": "fingerprint",
+      "ts": 1775682410441,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.57,
+          "chg": false
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "3aedf342-f2e8-4029-a6e2-40ad8ad87ec6",
+      "ev": "view",
+      "ts": 1775682410442,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "ea7fe920-1b87-4be1-a639-4739bb53c77f",
+      "ev": "engagement",
+      "ts": 1775682410442,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "type": "ghost_flush",
+        "count": 2,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "0791952a-061a-46fe-a8d7-b5b553f5d379",
+      "ev": "instrument",
+      "ts": 1775682410589,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "action": "start",
+        "tool": "cancel-score",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "0a1682ba-d0e6-4a41-9c6d-803fb4c38c29",
+      "ev": "fingerprint",
+      "ts": 1775682410595,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.57,
+          "chg": false
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "9ae7f160-f80b-4def-a9e3-bbe25c342e42",
+      "ev": "view",
+      "ts": 1775682410595,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "ecb5f6d4-8974-4c34-8040-0395060f8ede",
+      "ev": "scroll",
+      "ts": 1775682414323,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "depth": 25,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "e3f23d6b-42d7-4ee1-8ff9-d4b317a57fde",
+      "ev": "click",
+      "ts": 1775682420271,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 145,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "0fcf7f17-4051-4b74-ae64-4a5e129b99f6",
+      "ev": "click",
+      "ts": 1775682420271,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 145,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "1a9485fc-cc9c-4833-8f7f-7cc414775756",
+      "ev": "instrument",
+      "ts": 1775682420271,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "q1_click_to_cancel",
+      "meta": {
+        "action": "select",
+        "tool": "cancel-score",
+        "questionId": "q1_click_to_cancel",
+        "risk": "low",
+        "hesitation_ms": 9682,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "8c7589f8-9f52-4fca-8b4a-d10c4c06c393",
+      "ev": "click",
+      "ts": 1775682421807,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 375,
+        "y": 436,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "f4bcf130-aef1-41d4-bee8-ee66dd7a2e26",
+      "ev": "click",
+      "ts": 1775682421807,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 375,
+        "y": 436,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "14a8ac81-7a15-4fa3-8e16-8a24963ab5f1",
+      "ev": "click",
+      "ts": 1775682426884,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 115,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "16b5ea68-f6e7-409b-a26c-59c33c2561f9",
+      "ev": "click",
+      "ts": 1775682426884,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 115,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "d8e06c51-961e-4903-b245-8841d75df13a",
+      "ev": "instrument",
+      "ts": 1775682426885,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "q2_consent",
+      "meta": {
+        "action": "select",
+        "tool": "cancel-score",
+        "questionId": "q2_consent",
+        "risk": "low",
+        "hesitation_ms": 5078,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "3714d874-cb4e-4b97-8e6c-169aef529dcd",
+      "ev": "click",
+      "ts": 1775682428384,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 375,
+        "y": 402,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "e257adb3-8956-4fa4-834e-9d76801556f5",
+      "ev": "click",
+      "ts": 1775682428384,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 375,
+        "y": 402,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "eab218e4-2fbd-4766-9ce6-f706fa6cf038",
+      "ev": "click",
+      "ts": 1775682433736,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 115,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "25b3d63a-24aa-4728-87fb-ec1629e7b4c8",
+      "ev": "click",
+      "ts": 1775682433736,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 115,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "5bd232c8-9c00-4ac3-ac2e-e70862566f36",
+      "ev": "instrument",
+      "ts": 1775682433736,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "q3_retention",
+      "meta": {
+        "action": "select",
+        "tool": "cancel-score",
+        "questionId": "q3_retention",
+        "risk": "low",
+        "hesitation_ms": 5352,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "0ac7d07c-7b5c-4d6d-8214-d91ed2c8152d",
+      "ev": "click",
+      "ts": 1775682435215,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 375,
+        "y": 430,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "74f251fb-4c75-4613-b6af-2605901a8c94",
+      "ev": "click",
+      "ts": 1775682435215,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 375,
+        "y": 430,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "47915c34-1d89-41d9-9526-3935aecc0e4e",
+      "ev": "click",
+      "ts": 1775682445895,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 115,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "382b8120-ebd5-46ec-8283-e09f4cc7723a",
+      "ev": "click",
+      "ts": 1775682445895,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 115,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "da4dd657-707f-4306-9349-4c1df8cad0ae",
+      "ev": "instrument",
+      "ts": 1775682445895,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "q4_disclosure_timing",
+      "meta": {
+        "action": "select",
+        "tool": "cancel-score",
+        "questionId": "q4_disclosure_timing",
+        "risk": "low",
+        "hesitation_ms": 10680,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "13a7e4ef-a09c-496e-8265-32d93bdac338",
+      "ev": "click",
+      "ts": 1775682452154,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 380,
+        "y": 428,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "daa9add4-a8a7-475e-a61e-3278fc00951d",
+      "ev": "click",
+      "ts": 1775682452154,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 380,
+        "y": 428,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "821d9f98-9fae-4477-acd7-3814ab7b7e36",
+      "ev": "click",
+      "ts": 1775682457515,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 115,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "dc88a976-08fd-4d11-8d36-65bd1f3027bf",
+      "ev": "click",
+      "ts": 1775682457515,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 250,
+        "y": 115,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "aa980cac-9f4e-4251-a89e-5ca1506b2c73",
+      "ev": "instrument",
+      "ts": 1775682457515,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "q5_annual_reminder",
+      "meta": {
+        "action": "select",
+        "tool": "cancel-score",
+        "questionId": "q5_annual_reminder",
+        "risk": "low",
+        "hesitation_ms": 5361,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "231623f6-7cee-49f7-8319-956a59f351e4",
+      "ev": "click",
+      "ts": 1775682463375,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 338,
+        "y": 422,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "5866ff8b-29be-4d24-a59a-287900a013ea",
+      "ev": "click",
+      "ts": 1775682463375,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 338,
+        "y": 422,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "23758724-51c0-4755-bbed-c6e7cf05c739",
+      "ev": "instrument",
+      "ts": 1775682463514,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "action": "complete",
+        "tool": "cancel-score",
+        "status": "compliant",
+        "exposure": 0,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "ba48cff3-ef68-499d-89e1-e177ed16f167",
+      "ev": "engagement",
+      "ts": 1775682470809,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "state": "blur",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "f8160562-1054-4307-bdd2-be848b6994b8",
+      "ev": "engagement",
+      "ts": 1775682470809,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "state": "blur",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "2f48d37a-97af-4975-8f26-9ef0246d07c3",
+      "ev": "fingerprint",
+      "ts": 1775682470931,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.57,
+          "chg": true
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "d3c3716d-75a3-4fd5-b5e6-865fe8247b0d",
+      "ev": "view",
+      "ts": 1775682470931,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "791d912d-4db0-4e11-8e57-67551bc0a900",
+      "ev": "engagement",
+      "ts": 1775682470932,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "type": "ghost_flush",
+        "count": 2,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "7a1d76a8-699d-492e-a557-c2ee121d7c7c",
+      "ev": "fingerprint",
+      "ts": 1775682470968,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "res": "1536x864",
+        "mem": 8,
+        "cpu": 16,
+        "con": "4g",
+        "lat": 100,
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 0.57,
+          "chg": true
+        },
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "9fb13320-6c44-49f9-b656-3a5d930ed831",
+      "ev": "view",
+      "ts": 1775682470968,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "0d37d7ef-ccfa-49c8-abc3-4101db0fb35c",
+      "ev": "scroll",
+      "ts": 1775682474772,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "depth": 25,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "864d13fa-9c36-4684-9851-cd0b8dfa4d87",
+      "ev": "scroll",
+      "ts": 1775682474910,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "depth": 50,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "b0f0ad39-6418-413d-aad9-97f273fee51d",
+      "ev": "scroll",
+      "ts": 1775682475049,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "depth": 75,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "2465e1f6-fe92-4f44-b3ec-42675a8cd3bd",
+      "ev": "scroll",
+      "ts": 1775682480451,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "depth": 100,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "4e4bc7ad-ae68-40f9-82e0-816f2d7a9dbf",
+      "ev": "click",
+      "ts": 1775682485367,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 673,
+        "y": 88,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "5e0fe434-62c8-4aa2-8aee-08196ab2d650",
+      "ev": "click",
+      "ts": 1775682485367,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 673,
+        "y": 88,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "075f8982-6b96-495a-aa1b-3f28fc149fa2",
+      "ev": "form",
+      "ts": 1775682487174,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "action": "harvest",
+        "field": "",
+        "len": 16,
+        "isLead": true,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "d8b60e94-3393-4525-8f10-48f24f48ed02",
+      "ev": "form",
+      "ts": 1775682487174,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "action": "harvest",
+        "field": "",
+        "len": 16,
+        "isLead": true,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "9cfe4ea0-5be1-4bc2-863b-2c8a8f899dd8",
+      "ev": "click",
+      "ts": 1775682487177,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 935,
+        "y": 88,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "ad6ef8a1-66c3-497b-bc45-47c78cad4a23",
+      "ev": "click",
+      "ts": 1775682487177,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "el": "BUTTON",
+      "meta": {
+        "type": "standard",
+        "x": 935,
+        "y": 88,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "b80107be-cf2c-4b48-8c03-1cb70704ca68",
+      "ev": "cursor",
+      "ts": 1775683197753,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 990,
+        "y": 726,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "20db0858-4fda-4fa5-b54a-b2506f8c1e9f",
+      "ev": "cursor",
+      "ts": 1775683197753,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 990,
+        "y": 726,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "08d709cf-3cef-4277-9a01-765a23335671",
+      "ev": "cursor",
+      "ts": 1775683202211,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 957,
+        "y": 479,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "820e8122-589f-453c-ae27-ec9832f87538",
+      "ev": "cursor",
+      "ts": 1775683202211,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 957,
+        "y": 479,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "ee54c972-be18-472a-ae5e-e06e191cb1a4",
+      "ev": "scroll",
+      "ts": 1775683205807,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "depth": 25,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "c2777c1f-1f81-46dc-84e5-06c74619c64c",
+      "ev": "scroll",
+      "ts": 1775683206182,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "depth": 50,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "ef8f616e-8199-4577-bdfc-2ac8d5ed9728",
+      "ev": "scroll",
+      "ts": 1775683206203,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "depth": 75,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "aa4caa65-2569-4d5b-9445-3b0a43dc715f",
+      "ev": "scroll",
+      "ts": 1775683206224,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "depth": 100,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "3f445b34-8806-4d60-b2dd-9aff7c2f1cc8",
+      "ev": "cursor",
+      "ts": 1775683207521,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 964,
+        "y": 517,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "2c51f5d4-9105-4326-898e-a94c2c6af70d",
+      "ev": "cursor",
+      "ts": 1775683207521,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 964,
+        "y": 517,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "558b6227-8418-4bc3-b669-23bdc54400d0",
+      "ev": "cursor",
+      "ts": 1775683218675,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 1000,
+        "y": 721,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "7d7b04bc-edb9-4fc3-bbd5-88ea05fb1488",
+      "ev": "cursor",
+      "ts": 1775683218675,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 1000,
+        "y": 721,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "16e6d701-334d-4c0f-8028-a4be447e8332",
+      "ev": "cursor",
+      "ts": 1775683221379,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 467,
+        "y": 0,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "41d1afd3-8279-4180-b5a0-d3300a346a43",
+      "ev": "cursor",
+      "ts": 1775683221379,
+      "sid": "sid-qvsk937nldmnqjfhth",
+      "url": "/agents",
+      "meta": {
+        "x": 467,
+        "y": 0,
+        "uid": "hero_final_verified@dtul.com",
+        "org": "Verified Hero Org"
+      }
+    },
+    {
+      "id": "e682ae91-81a4-4a04-84b8-7394ceba6963",
+      "ev": "fingerprint",
+      "ts": 1775685321107,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+        "res": "1680x1050",
+        "mem": 16,
+        "cpu": 7,
+        "con": "unknown",
+        "lat": "unknown",
+        "lang": "en-US",
+        "tz": "Asia/Calcutta",
+        "doNotTrack": null,
+        "bat": {
+          "lvl": 1,
+          "chg": true
+        },
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "0af9af3b-f8cc-4f08-bc03-b9d891d9a899",
+      "ev": "view",
+      "ts": 1775685321107,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "referrer": "",
+        "trigger": "init",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "21a80e73-1ae0-437e-b8e7-16413b389c3b",
+      "ev": "engagement",
+      "ts": 1775685321108,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "type": "ghost_flush",
+        "count": 2,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "dd337abd-5593-4c40-a1eb-0512636c98bf",
+      "ev": "cursor",
+      "ts": 1775685321121,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 528,
+        "y": 154,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "f2976e59-b8f1-42e3-b290-0b913a4560f3",
+      "ev": "cursor",
+      "ts": 1775685326917,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 524,
+        "y": 221,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "e6c2a91a-eff4-4c99-b7ba-859a48a0e29a",
+      "ev": "cursor",
+      "ts": 1775685328924,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 800,
+        "y": 44,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "7ce17fdf-b8dd-43fa-b98e-52e1578314e3",
+      "ev": "cursor",
+      "ts": 1775685331097,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 155,
+        "y": 32,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "be3485d3-d309-422c-948e-791e495c9d1e",
+      "ev": "scroll",
+      "ts": 1775685331557,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "18d67660-8a38-436d-8c3b-786646b05dbb",
+      "ev": "cursor",
+      "ts": 1775685334133,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 573,
+        "y": 271,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "9b98dff0-7c7c-4620-9bf8-dcef1f5ffbde",
+      "ev": "scroll",
+      "ts": 1775685334938,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "c1cea38b-4cd9-48d2-a25a-01b6d060cccc",
+      "ev": "cursor",
+      "ts": 1775685336139,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 1052,
+        "y": 407,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "d30b3325-0981-44e5-86f2-fec809f95ea9",
+      "ev": "click",
+      "ts": 1775685337717,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 874,
+        "y": 392,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "bd230236-61e4-42a7-aa8c-8a5b4e075fcd",
+      "ev": "cursor",
+      "ts": 1775685338236,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 872,
+        "y": 392,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "451f5aef-02b2-4e65-bbe1-07b377e88df4",
+      "ev": "click",
+      "ts": 1775685338823,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 828,
+        "y": 332,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "f6a6b07f-286d-4c28-8df9-154860ba3244",
+      "ev": "scroll",
+      "ts": 1775685339703,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "7bf673c6-76ba-4800-932f-e0c07f6131e3",
+      "ev": "cursor",
+      "ts": 1775685340764,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 815,
+        "y": 331,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "20c66702-3cef-41d7-a4dd-74a2be40dcca",
+      "ev": "cursor",
+      "ts": 1775685343381,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "meta": {
+        "x": 566,
+        "y": 177,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "57a925e7-4376-4cc3-8757-f8e2f8893053",
+      "ev": "click",
+      "ts": 1775685343921,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/",
+      "el": "A",
+      "meta": {
+        "type": "standard",
+        "x": 577,
+        "y": 45,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "4e5f6f4b-99c5-4b49-90bc-7d4d9fda2f6d",
+      "ev": "scroll",
+      "ts": 1775685345105,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "ff233ec3-93e1-4e17-bfbb-1adce901a122",
+      "ev": "scroll",
+      "ts": 1775685345507,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "c73ab6f6-217b-49ca-b836-30471e0f3a32",
+      "ev": "scroll",
+      "ts": 1775685345813,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "3ad38cf4-1fc3-475f-a8c0-4ae762dd721a",
+      "ev": "cursor",
+      "ts": 1775685347485,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments",
+      "meta": {
+        "x": 585,
+        "y": 292,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "d55d4ba6-9fef-44b4-9c79-881fd73ff063",
+      "ev": "click",
+      "ts": 1775685347883,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments",
+      "el": "instrument:cancel-score",
+      "meta": {
+        "type": "standard",
+        "x": 794,
+        "y": 577,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "3962e975-990c-4562-ae07-64fdcdac36f1",
+      "ev": "instrument",
+      "ts": 1775685348563,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "action": "start",
+        "tool": "cancel-score",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "40075016-d1a6-4aa3-8114-959284f961f2",
+      "ev": "instrument",
+      "ts": 1775685348565,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "action": "start",
+        "tool": "cancel-score",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "40831a7d-ee14-4644-9824-b92773a28175",
+      "ev": "click",
+      "ts": 1775685349714,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments/cancel-score",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 473,
+        "y": 383,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "47c04645-0b42-4432-88d9-69e5c0f3f704",
+      "ev": "scroll",
+      "ts": 1775685349806,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "af463b8c-6d49-4794-bb63-8f0af6aa4842",
+      "ev": "scroll",
+      "ts": 1775685349861,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "898d56d3-a87d-4eee-9fc0-b9f2f7a8fbc2",
+      "ev": "scroll",
+      "ts": 1775685350403,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "859ad2fa-1953-4e65-8f75-b1eee994c1c8",
+      "ev": "cursor",
+      "ts": 1775685351641,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments/cancel-score",
+      "meta": {
+        "x": 456,
+        "y": 374,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "28f5facf-1c90-45f3-a8f6-b9fb2932eefe",
+      "ev": "cursor",
+      "ts": 1775685353659,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments",
+      "meta": {
+        "x": 685,
+        "y": 44,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a8e09770-921a-4b0d-8622-f0cf72dc3a2f",
+      "ev": "click",
+      "ts": 1775685353775,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/assessments",
+      "el": "A",
+      "meta": {
+        "type": "standard",
+        "x": 685,
+        "y": 44,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "946abb19-207a-40a8-87e2-8a30444a69c3",
+      "ev": "scroll",
+      "ts": 1775685354494,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "137b277f-7c36-43f9-84b0-98f7ec66612a",
+      "ev": "scroll",
+      "ts": 1775685354536,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "5001402b-a3e9-4046-b9e6-bc4b5f840f78",
+      "ev": "scroll",
+      "ts": 1775685357951,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a49b52d4-4833-4a11-93e6-0904471dd301",
+      "ev": "scroll",
+      "ts": 1775685358021,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "c066cd9d-fb07-44dc-a5fe-0a16579185c2",
+      "ev": "cursor",
+      "ts": 1775685358465,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 687,
+        "y": 276,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "40e04ded-2e9b-426a-93a0-badaece9fe80",
+      "ev": "scroll",
+      "ts": 1775685359063,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "61952ff4-f37e-48b9-9e8a-58f12b74888c",
+      "ev": "cursor",
+      "ts": 1775685360661,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 1008,
+        "y": 365,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "c537ac79-3645-4b1b-aeb7-bd5974259d6a",
+      "ev": "cursor",
+      "ts": 1775685362869,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 761,
+        "y": 301,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "f46bef92-c1e9-4a80-99bd-80aeaf070730",
+      "ev": "engagement",
+      "ts": 1775685363818,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "22d7f650-83fa-4fdf-90e0-86b33c1fe5a9",
+      "ev": "engagement",
+      "ts": 1775685513363,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "81744ea9-5579-4966-a790-51774a1cc2a4",
+      "ev": "engagement",
+      "ts": 1775685514082,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "8b388888-b5d9-4d8e-b7f1-dfad9e751e31",
+      "ev": "engagement",
+      "ts": 1775685514938,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "7e6bdc80-c173-4b06-9a3d-5176914946cf",
+      "ev": "engagement",
+      "ts": 1775685515346,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "d2bcdb05-7b46-49eb-a6c4-8dca133913a3",
+      "ev": "engagement",
+      "ts": 1775686095093,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "6e07bff8-3de9-433b-ada8-0a04ebb14f17",
+      "ev": "cursor",
+      "ts": 1775686095372,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 877,
+        "y": 722,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "1caa0524-bd9e-4b26-8370-716e8dbfd125",
+      "ev": "engagement",
+      "ts": 1775686096205,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "821cbd39-a86c-4822-8849-71955f6e8b61",
+      "ev": "engagement",
+      "ts": 1775686097042,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "1cb234cd-8e85-41c6-ac68-9437e8a242c8",
+      "ev": "engagement",
+      "ts": 1775686100081,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b720bec4-f739-4e26-9a19-1b4d2615d9f3",
+      "ev": "engagement",
+      "ts": 1775686101148,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "3d60790d-6d59-4730-9456-88e7eae39d98",
+      "ev": "engagement",
+      "ts": 1775686101918,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "4f752c3e-a3e8-409a-bb4a-a4901f4816d9",
+      "ev": "engagement",
+      "ts": 1775686102469,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "8b65bb03-58a9-4856-b124-252710e6f86f",
+      "ev": "engagement",
+      "ts": 1775686103095,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "5e61d595-15f4-4996-b7fc-cb383df8bc94",
+      "ev": "engagement",
+      "ts": 1775686198357,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "3b60b841-53cd-4bf1-9435-24ba1ecceff0",
+      "ev": "cursor",
+      "ts": 1775686198839,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 645,
+        "y": 0,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "facb5099-8d4d-4d2f-9fbe-5ca8676fcd17",
+      "ev": "scroll",
+      "ts": 1775686199510,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b7888d91-cda1-48c5-a8a8-f4d3cd32e968",
+      "ev": "scroll",
+      "ts": 1775686199560,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 75,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b2e41580-8bab-4516-9dc4-5f1b00a95f4d",
+      "ev": "scroll",
+      "ts": 1775686199608,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 100,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "904a70d8-0cb3-4f1d-a5eb-552a422a6146",
+      "ev": "cursor",
+      "ts": 1775686200844,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 674,
+        "y": 201,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "7aa4eb5a-d0cb-4416-b72d-74d9ad6ff613",
+      "ev": "scroll",
+      "ts": 1775686201879,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 25,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "cc6aeccd-775c-4607-a3c6-d0e7010b47eb",
+      "ev": "scroll",
+      "ts": 1775686201941,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "depth": 50,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "2dbd7d1b-9cbc-4750-a6f4-f726fce8f6d1",
+      "ev": "cursor",
+      "ts": 1775686203212,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 565,
+        "y": 241,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "fccefbf3-742f-49f3-8e67-c8f4f127f6bd",
+      "ev": "click",
+      "ts": 1775686203436,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "el": "background",
+      "meta": {
+        "type": "standard",
+        "x": 565,
+        "y": 241,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a51d689c-8df0-457a-a356-3f179b0ea64b",
+      "ev": "cursor",
+      "ts": 1775686205615,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 571,
+        "y": 246,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "11bc95cc-59da-41c5-b204-952ea94ec12f",
+      "ev": "cursor",
+      "ts": 1775686208601,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 650,
+        "y": 292,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "e52b31bd-c05b-426f-9926-04e6777516f5",
+      "ev": "engagement",
+      "ts": 1775686210462,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "b1ffd97a-8a2f-4cfd-908e-ef0e424dfe85",
+      "ev": "cursor",
+      "ts": 1775686217928,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 25,
+        "y": 124,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "39fc18af-fdae-4c4d-b06c-7aaf268c5b59",
+      "ev": "cursor",
+      "ts": 1775686220518,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 200,
+        "y": 236,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "719529d0-91b8-462e-8899-34dc6a9d2be2",
+      "ev": "cursor",
+      "ts": 1775686228974,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 112,
+        "y": 245,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "6034667c-499f-43e4-ae8e-2ea2ecb1c79e",
+      "ev": "cursor",
+      "ts": 1775686230975,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "x": 136,
+        "y": 144,
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "ce670084-f737-46e0-b41f-ffa656a391c8",
+      "ev": "engagement",
+      "ts": 1775686231437,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "051aeef3-7912-4679-8373-07f0359fb2e4",
+      "ev": "engagement",
+      "ts": 1775686231439,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "0d5bd046-cd10-4b1e-9daf-5de1f9027dea",
+      "ev": "engagement",
+      "ts": 1775686233138,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "a501ea72-6894-499e-9332-709c37f6a619",
+      "ev": "engagement",
+      "ts": 1775686234435,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "12be4551-58b4-442f-9f5c-f3abf7296941",
+      "ev": "engagement",
+      "ts": 1775686234726,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "focus",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
+      }
+    },
+    {
+      "id": "f555bb3d-c09c-4ea5-b506-ea2b499f8e47",
+      "ev": "engagement",
+      "ts": 1775686235459,
+      "sid": "sid-iojtj6jiymdmnql6ykr",
+      "url": "/resources",
+      "meta": {
+        "state": "blur",
+        "uid": "akshat10.12.2008@gmail.com",
+        "org": "D-tul"
       }
     }
   ],
